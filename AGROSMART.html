@@ -1,9 +1,8 @@
 <!DOCTYPE html>
 <html lang="en"><head><meta charset="utf-8"><title>AGROSMART – Predict. Optimize. Manage. Grow.</title>
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Sora:wght@600;700;800&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
-<meta name="claude:search" content="AGROSMART is an interactive agricultural resource management and crop yield prediction app. It has five live mathematics modules (matrix algebra, ODEs, multivariate calculus, vector calculus, integral calculus) plus a farm editor and analysis dashboard. Dark glassmorphism dashboard with five switchable colour palettes (Lavender, Cherry Cola, Glacier Blue, Pistachio, Tropical Aqua) and a light/dark toggle, like a premium farm-tech SaaS.">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<style>
+<script type="text/javascript" src="https://gc.kis.v2.scr.kaspersky-labs.com/FD126C42-EBFA-4E12-B309-BB3FDD723AC1/main.js?attr=TXNv2rExuxEjfhHzesiQD7yF5WyhX6B2BgQOG85l1hu8_912C7ejy_tS98Q0S2TYbT58lpTC3sN63ftU5iBqiJLONPOVhjsnp4NSCQLpKEUovzU2tNspBGnyijq9EzlyZKzNYMBa6mrzhIu9z8SLhu3OaIge7zHNyMlOylAby3FkFYAXjbWMCacIRK8UzZsiaav1tSjT5kS654edIG0B1G5zzVE6O6SWWPQbuNPuvgEXSlhAZElGce1ZrYV2DbMW6Uh_txo3ujopzdJy42EwrBXjy-Yhq0bhUKIHnhm1AUnDwPPdhznaq2AGjtN0rTm8ak3LxqTxvkzsd3TpsK6VzA" charset="UTF-8"></script><link rel="stylesheet" crossorigin="anonymous" href="https://gc.kis.v2.scr.kaspersky-labs.com/E3E8934C-235A-4B0E-825A-35A08381A191/abn/main.css?attr=aHR0cHM6Ly9jb250cmlidXRpb24udXNlcmNvbnRlbnQuZ29vZ2xlLmNvbS9kb3dubG9hZD9jPUNneGlZWEprWDNOMGIzSmhaMlVTVUJJTmNtVnpjRzl1YzJWZlpHRjBZUm9fQ2pBMllqZ3lOMlJsTmpsaU1ESTNZVGMzTURBd05qWXlZVFEzT0RnMVpHSTJPVEF6TnpBMFlUUTBNell5T0RnMlpUUVNDeElIRUt5YTU5M2FGeGdCJmZpbGVuYW1lPUFHUk9TTUFSVF9zaW1wbGlmaWVkLmh0bWwmb3BpPTEwMzEzNTA1MA"/><style>
 :root{--bgd:#050f24;--c1:#0a1f44;--c2:#0d3e7c;--c3:#1579e6;--c4:#5baff9;--c5:#b9deff;--c6:#eaf6ff;--a0:#1579e6;--a1:#5baff9;--a2:#b9deff;
 --bg:var(--c6);--card:rgba(255,255,255,.72);--ln:color-mix(in srgb,var(--c2) 22%,transparent);--tx:var(--bgd);--mu:color-mix(in srgb,var(--bgd) 62%,var(--c6));--g:var(--a0);--s2:var(--a1);--s3:var(--c2);--in:rgba(255,255,255,.75);--sh:0 8px 30px rgba(0,0,0,.08);--er:#b3261e;
 box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
@@ -22,18 +21,18 @@ aside{width:248px;background:linear-gradient(170deg,var(--c1),var(--bgd));color:
 aside a{display:block;color:rgba(255,255,255,.74);text-decoration:none;padding:10px 14px;border-radius:14px;margin:3px 0;font-size:14px;transition:.25s;position:relative}
 aside a:hover{background:rgba(255,255,255,.1);color:#fff;transform:translateX(4px)}
 aside a.on{background:linear-gradient(135deg,var(--a0),var(--c2));color:#fff;font-weight:700;box-shadow:0 6px 22px color-mix(in srgb,var(--a0) 55%,transparent)}
-.sw-wrap{margin-top:18px;padding-top:16px;border-top:1px solid rgba(255,255,255,.14)}.sw-t{font-size:10.5px;letter-spacing:.16em;text-transform:uppercase;opacity:.65;margin-bottom:9px}
-.sw{display:flex;gap:7px;flex-wrap:wrap}
-button.pl{width:36px;height:20px;border-radius:99px;border:2px solid transparent;padding:0;cursor:pointer;box-shadow:inset 0 0 0 1px rgba(255,255,255,.3);transition:.25s}button.pl:hover{transform:scale(1.15)}button.pl.on{border-color:#fff;box-shadow:0 0 14px var(--a1)}
-button.mb{width:100%;margin-top:12px;background:rgba(255,255,255,.1);border:1px solid rgba(255,255,255,.22);color:#fff;font-size:13px}
+.sw-wrap{margin-top:18px;padding-top:16px;border-top:1px solid rgba(255,255,255,.14)}
+button.mb{width:100%;margin-top:8px;background:rgba(255,255,255,.1);border:1px solid rgba(255,255,255,.22);color:#fff;font-size:13px;box-shadow:none}
+button.mb.active{background:linear-gradient(135deg,var(--a0),var(--c2));border-color:rgba(255,255,255,.35)}
 main{flex:1;min-width:0;padding:14px clamp(4px,2vw,24px) 40px;max-width:1200px}
-#pg>*{animation:rise .75s cubic-bezier(.2,.7,.2,1) both;animation-delay:calc(var(--i,0)*70ms)}
-@keyframes rise{from{opacity:0;transform:translateY(22px) scale(.985)}}
+#pg>*{animation:rise .6s cubic-bezier(.2,.7,.2,1) both;animation-delay:calc(var(--i,0)*60ms)}
+@keyframes rise{from{opacity:0;transform:translateY(18px) scale(.985)}}
 h1{font:800 clamp(26px,3.4vw,38px)/1.15 Sora,Inter,sans-serif;margin:0 0 4px;letter-spacing:-.01em;background:linear-gradient(90deg,var(--tx),var(--g));-webkit-background-clip:text;background-clip:text;color:transparent}
-h3{margin:0 0 12px;font:700 16px Sora,Inter,sans-serif}.mu{color:var(--mu)}
+h3{margin:0 0 12px;font:700 16px Sora,Inter,sans-serif}h4{margin:16px 0 8px;font:700 14px Sora,Inter,sans-serif;color:var(--g)}.mu{color:var(--mu)}
 .card{background:var(--card);backdrop-filter:blur(18px) saturate(1.3);-webkit-backdrop-filter:blur(18px) saturate(1.3);border:1px solid var(--ln);border-radius:22px;padding:22px;margin:16px 0;box-shadow:var(--sh),inset 0 1px 0 rgba(255,255,255,.08);transition:border-color .3s,box-shadow .3s}
 .card:hover{border-color:color-mix(in srgb,var(--a1) 55%,transparent);box-shadow:var(--sh),0 0 34px color-mix(in srgb,var(--a1) 14%,transparent)}
 .g{display:grid;grid-template-columns:repeat(auto-fit,minmax(190px,1fr));gap:14px}
+.g2{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:16px}
 label{display:flex;flex-direction:column;font-size:12.5px;color:var(--mu);gap:5px;font-weight:500}
 input,select,button{font:inherit;padding:10px 12px;border-radius:12px;border:1px solid var(--ln);background:var(--in);color:var(--tx);transition:.2s}
 input:focus,select:focus{outline:0;border-color:var(--a1);box-shadow:0 0 0 3px color-mix(in srgb,var(--a1) 28%,transparent)}input.bad{border-color:var(--er)}
@@ -45,53 +44,63 @@ button.s{background:transparent;color:var(--g);border:1px solid var(--g);box-sha
 .kp{display:grid;grid-template-columns:repeat(auto-fit,minmax(160px,1fr));gap:14px;margin:16px 0}
 .kp div{background:var(--card);backdrop-filter:blur(14px);border:1px solid var(--ln);border-radius:20px;padding:18px;position:relative;overflow:hidden;transition:.3s}
 .kp div::before{content:"";position:absolute;left:0;right:0;top:0;height:3px;background:linear-gradient(90deg,var(--a0),var(--a1),var(--a2))}
-.kp div:hover{transform:translateY(-5px);box-shadow:0 14px 36px color-mix(in srgb,var(--a1) 22%,transparent)}
-.kp b{display:block;font:800 23px Sora,Inter,sans-serif;background:linear-gradient(90deg,var(--g),var(--tx));-webkit-background-clip:text;background-clip:text;color:transparent}.kp span{font-size:12px;color:var(--mu)}
+.kp div:hover{transform:translateY(-4px);box-shadow:0 14px 36px color-mix(in srgb,var(--a1) 22%,transparent)}
+.kp b{display:block;font:800 22px Sora,Inter,sans-serif;background:linear-gradient(90deg,var(--g),var(--tx));-webkit-background-clip:text;background-clip:text;color:transparent}.kp span{font-size:12px;color:var(--mu)}
 pre{background:var(--in);border:1px solid var(--ln);border-radius:14px;padding:14px;overflow-x:auto;font:12px/1.6 "JetBrains Mono",ui-monospace,Menlo,monospace;max-height:300px;white-space:pre-wrap}
 .ch{width:100%;height:auto}.ch text{fill:var(--mu);font-size:11px}canvas{max-width:100%;border-radius:16px;border:1px solid var(--ln);box-shadow:0 0 30px color-mix(in srgb,var(--a1) 18%,transparent)}
 .tbl{overflow-x:auto}table{border-collapse:collapse;width:100%;font-size:13px}th{font-size:11px;letter-spacing:.1em;text-transform:uppercase;color:var(--g)}td,th{padding:9px 10px;border-bottom:1px solid var(--ln);text-align:left}tr:hover td{background:color-mix(in srgb,var(--a1) 8%,transparent)}td input{width:82px}
 .bars>div{display:flex;align-items:center;gap:10px;margin:8px 0}.bars span{width:84px;font-size:13px;flex:none}.bars i{height:14px;background:linear-gradient(90deg,var(--a0),var(--a1));border-radius:9px;display:block;min-width:3px;box-shadow:0 0 14px color-mix(in srgb,var(--a1) 55%,transparent)}.bars b{font-size:12px}
-.hero{position:relative;overflow:hidden;border-radius:32px;padding:clamp(28px,5vw,64px);color:#fff;min-height:440px;background:radial-gradient(70% 90% at 85% 10%,color-mix(in srgb,var(--a0) 70%,transparent),transparent 65%),linear-gradient(140deg,var(--c1),var(--bgd) 75%);border:1px solid rgba(255,255,255,.16);box-shadow:var(--sh),0 0 80px color-mix(in srgb,var(--a0) 25%,transparent)}
+.hero{position:relative;overflow:hidden;border-radius:32px;padding:clamp(28px,5vw,56px);color:#fff;min-height:380px;background:radial-gradient(70% 90% at 85% 10%,color-mix(in srgb,var(--a0) 70%,transparent),transparent 65%),linear-gradient(140deg,var(--c1),var(--bgd) 75%);border:1px solid rgba(255,255,255,.16);box-shadow:var(--sh),0 0 80px color-mix(in srgb,var(--a0) 25%,transparent)}
 .hin{position:relative;z-index:2;max-width:640px}
-.hero h1{font-size:clamp(44px,8vw,92px);line-height:1;margin:14px 0 10px;letter-spacing:.04em;background:linear-gradient(100deg,#fff 20%,var(--a2),var(--a1),#fff 80%);background-size:250% 100%;-webkit-background-clip:text;background-clip:text;color:transparent;animation:shine 6s linear infinite}
+.hero h1{font-size:clamp(42px,7.5vw,84px);line-height:1;margin:14px 0 10px;letter-spacing:.04em;background:linear-gradient(100deg,#fff 20%,var(--a2),var(--a1),#fff 80%);background-size:250% 100%;-webkit-background-clip:text;background-clip:text;color:transparent;animation:shine 6s linear infinite}
 @keyframes shine{to{background-position:-250% 0}}
 .bdg{display:inline-block;padding:6px 14px;border-radius:99px;font-size:12px;letter-spacing:.12em;text-transform:uppercase;background:rgba(255,255,255,.1);border:1px solid rgba(255,255,255,.28);backdrop-filter:blur(8px)}
-.tl{display:flex;gap:10px 18px;flex-wrap:wrap;font:700 clamp(16px,2.2vw,22px) Sora,Inter,sans-serif;margin-bottom:12px}.tl span{color:var(--a2);animation:pop .8s both}.tl span:nth-child(2){animation-delay:.15s;color:var(--a1)}.tl span:nth-child(3){animation-delay:.3s;color:var(--c5)}.tl span:nth-child(4){animation-delay:.45s;color:#fff}
-@keyframes pop{from{opacity:0;transform:translateY(14px)}}
+.tl{display:flex;gap:10px 18px;flex-wrap:wrap;font:700 clamp(16px,2.2vw,22px) Sora,Inter,sans-serif;margin-bottom:12px}.tl span{color:var(--a2)}.tl span:nth-child(2){color:var(--a1)}.tl span:nth-child(3){color:var(--c5)}.tl span:nth-child(4){color:#fff}
 .hero p{max-width:560px;opacity:.88}.cta{display:flex;gap:12px;flex-wrap:wrap;margin:20px 0}
 .chips{display:flex;gap:10px;flex-wrap:wrap}.chips span{padding:8px 14px;border-radius:14px;background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.18);font-size:13px}.chips b{font:800 17px Sora,sans-serif;color:var(--a1);margin-right:4px}
-.pick{margin-top:22px}.pick small{display:block;font-size:11px;letter-spacing:.16em;text-transform:uppercase;opacity:.7;margin-bottom:8px}.hero button.pl{width:56px;height:28px}
 .rows{position:absolute;left:-10%;right:-10%;bottom:-6%;height:46%;z-index:1;transform:perspective(260px) rotateX(58deg);transform-origin:bottom;background:repeating-linear-gradient(90deg,color-mix(in srgb,var(--a1) 55%,transparent) 0 2px,transparent 2px 58px),repeating-linear-gradient(0deg,color-mix(in srgb,var(--a1) 28%,transparent) 0 2px,transparent 2px 46px);-webkit-mask-image:linear-gradient(0deg,#000,transparent);mask-image:linear-gradient(0deg,#000,transparent);animation:fwd 4s linear infinite}
 @keyframes fwd{to{background-position:0 0,0 46px}}
-.orb{position:absolute;right:8%;top:12%;width:clamp(130px,22vw,260px);aspect-ratio:1;border-radius:50%;z-index:1;background:radial-gradient(circle at 32% 28%,#fff,var(--a2) 22%,var(--a1) 55%,var(--a0));box-shadow:0 0 90px var(--a1),0 0 200px color-mix(in srgb,var(--a0) 60%,transparent);animation:flt 7s ease-in-out infinite alternate}.orb.o2{right:30%;top:58%;width:70px;opacity:.7;animation-duration:5s;filter:blur(1px)}
-@keyframes flt{to{transform:translateY(-26px) scale(1.05)}}
-.mq{overflow:hidden;margin:20px 0;-webkit-mask-image:linear-gradient(90deg,transparent,#000 10%,#000 90%,transparent);mask-image:linear-gradient(90deg,transparent,#000 10%,#000 90%,transparent)}.mq div{display:flex;gap:38px;width:max-content;animation:mq 30s linear infinite;font:700 13px Sora,sans-serif;letter-spacing:.22em;text-transform:uppercase;color:var(--g);white-space:nowrap}
-@keyframes mq{to{transform:translateX(-50%)}}
+.orb{position:absolute;right:8%;top:12%;width:clamp(130px,22vw,240px);aspect-ratio:1;border-radius:50%;z-index:1;background:radial-gradient(circle at 32% 28%,#fff,var(--a2) 22%,var(--a1) 55%,var(--a0));box-shadow:0 0 90px var(--a1),0 0 200px color-mix(in srgb,var(--a0) 60%,transparent);animation:flt 7s ease-in-out infinite alternate}.orb.o2{right:30%;top:58%;width:66px;opacity:.7;animation-duration:5s;filter:blur(1px)}
+@keyframes flt{to{transform:translateY(-24px) scale(1.05)}}
 .note{border-left:4px solid var(--a1);padding:12px 16px;background:var(--card);backdrop-filter:blur(12px);border-radius:14px;font-size:13px;margin:16px 0}
-details summary{cursor:pointer;font-weight:700;font-family:Sora,Inter,sans-serif}.eq{font:13px "JetBrains Mono",ui-monospace,Menlo,monospace;background:var(--in);padding:3px 9px;border-radius:8px;display:inline-block;border:1px solid var(--ln)}
+details.adv{margin-top:16px;padding-top:14px;border-top:1px dashed var(--ln)}
+details.adv summary,details.math-bg summary{cursor:pointer;font-weight:700;font-family:Sora,Inter,sans-serif;font-size:13.5px;color:var(--g);list-style:none;display:flex;align-items:center;gap:8px;user-select:none}
+details.adv summary::-webkit-details-marker,details.math-bg summary::-webkit-details-marker{display:none}
+details.adv summary::before,details.math-bg summary::before{content:"▸";display:inline-block;transition:transform .2s}
+details[open].adv summary::before,details[open].math-bg summary::before{transform:rotate(90deg)}
+details.adv .adv-body{margin-top:14px}
+details.math-bg .math-body{margin-top:14px;padding-top:12px;border-top:1px solid var(--ln)}
+.eq{font:13px "JetBrains Mono",ui-monospace,Menlo,monospace;background:var(--in);padding:3px 9px;border-radius:8px;display:inline-block;border:1px solid var(--ln)}
 .mods{display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:16px}
 .mods a{background:var(--card);backdrop-filter:blur(14px);border:1px solid var(--ln);border-radius:22px;padding:20px;text-decoration:none;color:var(--mu);transition:.35s;position:relative;overflow:hidden;font-size:13px}
-.mods a::after{content:"";position:absolute;inset:0;background:linear-gradient(115deg,transparent 35%,color-mix(in srgb,var(--a1) 28%,transparent) 50%,transparent 65%);transform:translateX(-120%);transition:transform .7s}
-.mods a:hover::after{transform:translateX(120%)}.mods a:hover{transform:translateY(-8px) rotate(-.6deg);border-color:var(--a1);box-shadow:0 20px 44px color-mix(in srgb,var(--a1) 25%,transparent)}
+.mods a:hover{transform:translateY(-6px);border-color:var(--a1);box-shadow:0 18px 40px color-mix(in srgb,var(--a1) 24%,transparent)}
 .mods b{color:var(--g);font:700 16px Sora,Inter,sans-serif;display:block;margin-bottom:6px}
+.pill{display:inline-block;font-size:11px;font-weight:600;padding:3px 10px;border-radius:99px;background:color-mix(in srgb,var(--a1) 18%,transparent);color:var(--g);margin-left:8px;vertical-align:middle}
 ::-webkit-scrollbar{width:9px;height:9px}::-webkit-scrollbar-thumb{background:color-mix(in srgb,var(--a0) 60%,transparent);border-radius:9px}
 @media(max-width:800px){.app{flex-direction:column;padding:10px;gap:10px}aside{width:auto;height:auto;position:static;display:flex;overflow-x:auto;gap:4px;padding:8px;border-radius:20px}.brand,.tag,.sw-wrap{display:none}aside a{white-space:nowrap}.orb{opacity:.45}}
 @media(prefers-reduced-motion:reduce){*,*::before{animation:none!important;transition:none!important}}
-@media print{aside,button,#bar,.mq{display:none}main{max-width:none}body::before,body::after{display:none}.card{backdrop-filter:none}}
+@media print{aside,button,#bar{display:none}main{max-width:none}body::before,body::after{display:none}.card{backdrop-filter:none}}
 </style></head><body><div class="app"><aside id="nav"></aside><main id="pg"></main></div>
 <script>
 const $=s=>document.querySelector(s),F=(x,d=3)=>Number.isFinite(+x)?(+x).toFixed(d):'—',R=x=>'₹'+Math.round(x).toLocaleString('en-IN');
-function load(k,d){try{return JSON.parse(localStorage.getItem('agro_'+k))||d}catch(e){return d}}
+function load(k,d){try{const v=localStorage.getItem('agro_'+k);return v===null?d:JSON.parse(v)}catch(e){return d}}
 function save(k,v){try{localStorage.setItem('agro_'+k,JSON.stringify(v))}catch(e){}}
-// Illustrative crop parameters. W,N = reference seasonal water (mm, indicative FAO-style range) and nitrogen (kg/ha); Y = max yield t/ha; K = max biomass t/ha; d = days. NOT measured data.
+
+// Illustrative crop parameters (educational simulation mode)
 const CR={Rice:{d:120,Y:6,W:1200,N:120,K:13},Wheat:{d:120,Y:5,W:500,N:120,K:11},Maize:{d:110,Y:8,W:650,N:150,K:18},Tomato:{d:110,Y:50,W:500,N:150,K:10},Cotton:{d:160,Y:2.5,W:900,N:120,K:8},Sugarcane:{d:360,Y:80,W:1800,N:200,K:45}};
 const SO={Sandy:.07,Loam:.04,Clay:.02};
 let S=load('s',{farm:'Green Valley Farm',loc:'Karnataka, India',plots:[{n:'Plot A',c:'Rice',a:2},{n:'Plot B',c:'Maize',a:1.5},{n:'Plot C',c:'Tomato',a:1.5}],crop:'Rice',soil:'Loam',ar:5,th:30,wa:1000,fa:150,T:28,rain:600,days:120,bud:60000,cw:8,cf:30});
+let detailMode=load('detail',false);
 let err=[],cur='home';
+
 const showErr=()=>{const e=$('#er');if(e)e.innerHTML=err.join('<br>');return err.length>0};
 const nv=(id,l,mn,mx)=>{const e=$('#'+id),v=parseFloat(e.value);if(!(v>=mn&&v<=mx)){err.push(`${l} must be between ${mn} and ${mx}`);e.classList.add('bad');return null}e.classList.remove('bad');return v};
 const inp=(id,l,v,u,mn,mx,st=1)=>`<label>${l} <small>(${u})</small><input id="${id}" type="number" value="${v}" min="${mn}" max="${mx}" step="${st}"></label>`;
-const info=(a,b,c,d)=>`<details class=card open><summary>Problem · concept · equations · variables</summary><p><b>Real-world problem.</b> ${a}</p><p><b>Mathematical concept.</b> ${b}</p><p><b>Equation.</b> <span class=eq>${c}</span></p><p><b>Variables &amp; units.</b> ${d}</p></details>`;
+const advWrap=(title,body)=>`<details class="adv"${detailMode?' open':''}><summary>${title}</summary><div class="adv-body">${body}</div></details>`;
+const mathBox=(title,body,wasOpen)=>`<details class="card math-bg"${(wasOpen||detailMode)?' open':''}><summary>🔬 ${title}</summary><div class="math-body">${body}</div></details>`;
+const theory=(a,b,c,d)=>`<p><b>Problem:</b> ${a}</p><p><b>Concept:</b> ${b}</p><p><b>Equations:</b> <span class=eq>${c}</span></p><p class=mu style="font-size:13px"><b>Variables:</b> ${d}</p>`;
+const XP=(items,act)=>`<div class=card style="border-left:5px solid var(--a1)"><h3>🧭 Key Takeaways</h3><ul style="padding-left:20px;margin:0">${items.map(i=>`<li style="margin:7px 0">${i[0]} ${i[1]}</li>`).join('')}</ul>${act?`<p style="margin:12px 0 0"><b>✅ Recommended action:</b> ${act}</p>`:''}</div>`;
+
 // ---------- numerics ----------
 const sp=(f,a,b,n=400)=>{const h=(b-a)/n;let s=f(a)+f(b);for(let i=1;i<n;i++)s+=f(a+i*h)*(i%2?4:2);return s*h/3};
 function gam(z){if(z<.5)return Math.PI/(Math.sin(Math.PI*z)*gam(1-z));z-=1;const c=[.99999999999980993,676.5203681218851,-1259.1392167224028,771.32342877765313,-176.61502916214059,12.507343278686905,-.13857109526572012,9.9843695780195716e-6,1.5056327351493116e-7];let x=c[0];for(let i=1;i<9;i++)x+=c[i]/(z+i);const t=z+7.5;return Math.sqrt(2*Math.PI)*Math.pow(t,z+.5)*Math.exp(-t)*x}
@@ -102,11 +111,12 @@ function opt(cn,B,Wm,Fm,cw,cf){const p=CR[cn],a=2.3/p.W,b=2.3/p.N,YY=(w,f)=>p.Y*
 const cx=()=>({c:CR[S.crop],o:opt(S.crop,S.bud/S.ar,S.wa,S.fa,S.cw,S.cf)});
 function sim(wmm,h){const c=CR[S.crop],D=S.days,k1=.004*S.T+.01,k2=SO[S.soil],k12=k2,I=.2*(S.rain+wmm)/D,r=13/D,K=c.K,B0=.02*K;
  const Fn=(t,y)=>[-k1*y[0]+I,k12*y[0]-k2*y[1],r*(y[0]/(y[0]+h))*y[2]*(1-y[2]/K)];return{k1,k2,k12,I,h,r,K,B0,D,...rk(Fn,[S.th,S.th,B0],D,D*2)}}
+
 // ---------- drawing ----------
-function lc(ser,xl,yl){const W=560,H=250,L=48,B=34,R=10,T=14;const xs=ser.flatMap(s=>s.x),ys=ser.flatMap(s=>s.y),x0=Math.min(...xs),x1=Math.max(...xs),y0=Math.min(0,...ys),y1=(Math.max(...ys)*1.05)||1;
+function lc(ser,xl,yl){const W=560,H=240,L=48,B=34,R=10,T=14;const xs=ser.flatMap(s=>s.x),ys=ser.flatMap(s=>s.y),x0=Math.min(...xs),x1=Math.max(...xs),y0=Math.min(0,...ys),y1=(Math.max(...ys)*1.05)||1;
  const X=v=>L+(v-x0)/(x1-x0||1)*(W-L-R),Y=v=>H-B-(v-y0)/(y1-y0||1)*(H-B-T);let o=`<svg viewBox="0 0 ${W} ${H}" class=ch>`;
  for(let i=0;i<=4;i++){const v=y0+(y1-y0)*i/4,u=x0+(x1-x0)*i/4;o+=`<line x1="${L}" x2="${W-R}" y1="${Y(v)}" y2="${Y(v)}" stroke="var(--ln)"/><text x="${L-5}" y="${Y(v)+4}" text-anchor="end">${F(v,Math.abs(v)<10?1:0)}</text><text x="${X(u)}" y="${H-B+15}" text-anchor="middle">${F(u,x1<10?2:0)}</text>`}
- ser.forEach((s,k)=>o+=`<polyline fill="none" stroke="${s.c}" stroke-width="2.2" points="${s.x.map((v,i)=>X(v).toFixed(1)+','+Y(s.y[i]).toFixed(1)).join(' ')}"/><text x="${L+8+k*130}" y="10" style="fill:${s.c}">● ${s.n}</text>`);
+ ser.forEach((s,k)=>o+=`<polyline fill="none" stroke="${s.c}" stroke-width="2.2" points="${s.x.map((v,i)=>X(v).toFixed(1)+','+Y(s.y[i]).toFixed(1)).join(' ')}"/><text x="${L+8+k*135}" y="10" style="fill:${s.c}">● ${s.n}</text>`);
  return o+`<text x="${W/2}" y="${H-3}" text-anchor="middle">${xl}</text><text transform="rotate(-90 11 ${H/2})" x="11" y="${H/2}" text-anchor="middle">${yl}</text></svg>`}
 const br=(l,v,u)=>{const m=Math.max(...v.map(Math.abs))||1;return`<div class=bars>`+l.map((n,i)=>`<div><span>${n}</span><i style="width:${Math.max(0,v[i])/m*70}%"></i><b>${F(v[i],2)} ${u}</b></div>`).join('')+`</div>`};
 let RS=null;const cvar=n=>getComputedStyle(document.documentElement).getPropertyValue(n).trim(),h2r=h=>{h=h.replace('#','');return[0,2,4].map(i=>parseInt(h.substr(i,2),16))};
@@ -117,25 +127,54 @@ const tb=(h,rows)=>`<div class=tbl><table><tr>${h.map(x=>`<th>${x}</th>`).join('
 const H=()=>load('h',[]);
 const histTbl=n=>{const h=H().slice(-n).reverse();return h.length?tb(['Saved','Crop','Area ha','Budget','Yield t','Cost','Water m³'],h.map(r=>[r.t,r.c,r.ar,R(r.bud),F(r.Y,1),R(r.cost),Math.round(r.wv)])):'<p class=mu>No saved analyses yet. Use “Save scenario” on the Dashboard.</p>'};
 const logo='<svg width=32 viewBox="0 0 32 32"><path d="M5 27C5 13 13 5 28 5c0 14-8 22-23 22z" fill="var(--a1)"/><path d="M8 24c5-7 10-11 16-15" stroke="var(--bgd)" stroke-width="2" fill="none"/><circle cx="24" cy="9" r="2.3" fill="var(--bgd)"/><circle cx="15" cy="17" r="1.6" fill="var(--bgd)"/></svg>';
+
 // ---------- pages ----------
-const XP=(items,act)=>`<div class=card style="border-left:5px solid var(--a1)"><h3>🧭 What do these results mean?</h3><ul style="padding-left:20px;margin:0">${items.map(i=>`<li style="margin:7px 0">${i[0]} ${i[1]}</li>`).join('')}</ul>${act?`<p style="margin:12px 0 0"><b>✅ What to do:</b> ${act}</p>`:''}</div>`;
 const P={};
-P.home={h:()=>{const{c,o}=cx();return`<div class=hero><div class=rows></div><i class=orb></i><i class="orb o2"></i><div class=hin><span class=bdg>◆ Math-powered precision agriculture</span><h1>AGROSMART</h1><div class=tl><span>Predict.</span><span>Optimize.</span><span>Manage.</span><span>Grow.</span></div><p>An intelligent agricultural resource management and crop yield prediction system using Matrix Algebra and Calculus. Every number is computed live in your browser from the inputs you provide.</p><div class=cta><a class=btn href="#farm">Set up your farm →</a><a class="btn gh" href="#dash">Open dashboard</a></div><div class=chips><span><b>5</b>math modules</span><span><b>6</b>crops modelled</span><span><b>100%</b>live in-browser</span></div></div></div><div class=mq><div>${'<span>Matrix Algebra ✦</span><span>Differential Equations ✦</span><span>Multivariate Calculus ✦</span><span>Vector Calculus ✦</span><span>Integral Calculus ✦</span>'.repeat(2)}</div></div>
-<div class=kp><div><b>${S.crop}</b><span>Selected crop</span></div><div><b>${S.ar} ha</b><span>Analysed area</span></div><div><b>${F(o.Y*S.ar,1)} t</b><span>Model yield at optimum (illustrative)</span></div><div><b>${F(o.w,0)} mm</b><span>Optimal water per ha</span></div></div>
-<h3>Explore the mathematics</h3><div class=mods><a href="#m1"><b>Agricultural Resource Allocation</b>Matrix Algebra: Gauss, Gauss–Seidel, eigenvalues</a><a href="#m2"><b>Crop Growth &amp; Soil Moisture Prediction</b>Ordinary differential equations</a><a href="#m3"><b>Crop Yield &amp; Resource Optimisation</b>Multivariate calculus &amp; Lagrange multipliers</a><a href="#m4"><b>Soil Moisture Distribution &amp; Irrigation Analysis</b>Vector calculus: ∇, div, curl, ∇²</a><a href="#m5"><b>Total Agricultural Resource Consumption</b>Integral calculus: total water, Gamma &amp; Beta</a><a href="#dash"><b>Smart Dashboard</b><br>All modules combined + reports</a></div>
-<div class=note><b>Educational simulation mode.</b> Crop coefficients are illustrative demonstration values, not experimentally measured data. Reference seasonal water (mm) follows indicative FAO-style ranges only. Replace with local agronomic data before drawing real conclusions.</div>
+
+P.home={h:()=>{const{o}=cx();return`<div class=hero><div class=rows></div><i class=orb></i><i class="orb o2"></i><div class=hin><span class=bdg>◆ Simplified Precision Agriculture</span><h1>AGROSMART</h1><div class=tl><span>Predict.</span><span>Optimize.</span><span>Manage.</span><span>Grow.</span></div><p>Enter a few core farm numbers to plan water, fertilizer, and crop yields. All underlying engineering math runs live in the background—expand it anytime you want to inspect the equations.</p><div class=cta><a class=btn href="#farm">Set up your farm →</a><a class="btn gh" href="#dash">Open dashboard</a></div><div class=chips><span><b>5</b>planning tools</span><span><b>6</b>crops</span><span><b>Simple</b>first view</span></div></div></div>
+<div class=kp><div><b>${S.crop}</b><span>Selected crop</span></div><div><b>${S.ar} ha</b><span>Analysed area</span></div><div><b>${F(o.Y*S.ar,1)} t</b><span>Estimated yield</span></div><div><b>${F(o.w,0)} mm</b><span>Optimal water / ha</span></div></div>
+<h3>Planning Tools</h3><div class=mods>
+<a href="#m1"><b>Resource Allocation</b>Balance water, fertilizer &amp; labour across 3 plots</a>
+<a href="#m2"><b>Crop Growth &amp; Moisture</b>Simulate soil moisture &amp; biomass over the season</a>
+<a href="#m3"><b>Yield Optimisation</b>Find the best water &amp; nitrogen mix for your budget</a>
+<a href="#m4"><b>Moisture Distribution</b>Map wet/dry field zones &amp; irrigation boom coverage</a>
+<a href="#m5"><b>Resource Consumption</b>Estimate seasonal water volume &amp; rain/flood risks</a>
+<a href="#dash"><b>Smart Dashboard</b>See all results, scenarios &amp; reports in one place</a></div>
+<div class=note><b>Educational simulation mode.</b> Crop coefficients are illustrative demonstration values, not experimentally measured field data.</div>
 <h3>Recent analyses</h3><div class=card>${histTbl(3)}</div>`}};
-const FLD=[['ar','Land area (analysed crop)','ha',.1,1000,.1],['th','Initial soil moisture','% vol',5,60,1],['wa','Water availability','mm per ha per season',50,3000,10],['fa','Fertilizer availability','kg N per ha',0,400,5],['T','Mean temperature','°C',0,50,.5],['rain','Seasonal rainfall','mm',0,5000,10],['days','Cultivation duration','days',30,400,1],['bud','Available budget (total)','₹',0,1e7,1000],['cw','Water cost','₹ per mm per ha',.1,1000,.5],['cf','Fertilizer cost','₹ per kg N',.1,1000,.5]];
+
+// ---- Farm & Inputs
+const FLD_MAIN=[['ar','Land area','ha',.1,1000,.1],['bud','Total budget','₹',0,1e7,1000],['rain','Seasonal rainfall','mm',0,5000,10]];
+const FLD_ADV=[['th','Initial soil moisture','% vol',5,60,1],['wa','Water availability cap','mm/ha/season',50,3000,10],['fa','Fertilizer availability cap','kg N/ha',0,400,5],['T','Mean temperature','°C',0,50,.5],['days','Cultivation duration','days',30,400,1],['cw','Water cost','₹/mm/ha',.1,1000,.5],['cf','Fertilizer cost','₹/kg N',.1,1000,.5]];
+const ALL_FLD=[...FLD_MAIN,...FLD_ADV];
 const copt=s=>Object.keys(CR).map(k=>`<option ${k==s?'selected':''}>${k}</option>`).join('');
 const prow=(p,i)=>`<tr class=pr><td><input class=pn style="width:110px" value="${p.n}"></td><td><select class=pc>${copt(p.c)}</select></td><td><input class=pa type=number min=.1 step=.1 value="${p.a}"></td><td><button class=s onclick="delP(${i})">Remove</button></td></tr>`;
 const addP=()=>{S.plots.push({n:'Plot '+(S.plots.length+1),c:'Wheat',a:1});save('s',S);go()},delP=i=>{S.plots.splice(i,1);save('s',S);go()};
-P.farm={h:()=>`<h1>Farm &amp; Inputs</h1><p class=mu>Profiles, plots and analysis inputs. Saved automatically in this browser.</p>
-<div class=card><h3>Farm profile</h3><div class=g><label>Farm name<input id=fn value="${S.farm}"></label><label>Location<input id=fl value="${S.loc}"></label></div>
-<h3 style="margin-top:16px">Plots (multi-crop)</h3><div class=tbl><table><tr><th>Plot</th><th>Crop</th><th>Area (ha)</th><th></th></tr>${S.plots.map(prow).join('')}</table></div><button onclick="addP()" style="margin-top:10px">+ Add plot</button></div>
-<div class=card><h3>Analysis inputs</h3><div class=g><label>Crop<select id=cr>${copt(S.crop)}</select></label><label>Soil type<select id=so>${Object.keys(SO).map(k=>`<option ${k==S.soil?'selected':''}>${k}</option>`).join('')}</select></label>${FLD.map(f=>inp(f[0],f[1],S[f[0]],f[2],f[3],f[4],f[5])).join('')}</div><div id=er class=er></div></div>`,
+
+P.farm={h:()=>`<h1>Farm &amp; Inputs</h1><p class=mu>Start with the 5 main inputs below. Everything saves automatically in your browser.</p>
+<div class=card><h3>Main Farm Inputs</h3>
+<div class=g>
+  <label>Crop<select id=cr>${copt(S.crop)}</select></label>
+  <label>Soil type<select id=so>${Object.keys(SO).map(k=>`<option ${k==S.soil?'selected':''}>${k}</option>`).join('')}</select></label>
+  ${FLD_MAIN.map(f=>inp(f[0],f[1],S[f[0]],f[2],f[3],f[4],f[5])).join('')}
+</div>
+<div id=er class=er></div>
+${advWrap('Advanced farm profile, multi-crop plots &amp; cost settings',`
+  <div class=g style="margin-bottom:16px">
+    <label>Farm name<input id=fn value="${S.farm}"></label>
+    <label>Location<input id=fl value="${S.loc}"></label>
+  </div>
+  <div class=g>${FLD_ADV.map(f=>inp(f[0],f[1],S[f[0]],f[2],f[3],f[4],f[5])).join('')}</div>
+  <h4>Multi-crop plots (used on Dashboard)</h4>
+  <div class=tbl><table><tr><th>Plot</th><th>Crop</th><th>Area (ha)</th><th></th></tr>${S.plots.map(prow).join('')}</table></div>
+  <button onclick="addP()" style="margin-top:10px">+ Add plot</button>
+`)}
+</div>`,
 r:e=>{err=[];S.farm=$('#fn').value;S.loc=$('#fl').value;S.plots=[...document.querySelectorAll('.pr')].map(r=>({n:r.querySelector('.pn').value,c:r.querySelector('.pc').value,a:Math.max(.1,parseFloat(r.querySelector('.pa').value)||.1)}));S.crop=$('#cr').value;S.soil=$('#so').value;
- if(e&&e.target.id=='cr'){S.days=CR[S.crop].d;$('#days').value=S.days}FLD.forEach(f=>{const v=nv(f[0],f[1],f[3],f[4]);if(v!=null)S[f[0]]=v});showErr();save('s',S)}};
-// ---- Module 1
+ if(e&&e.target.id=='cr'){S.days=CR[S.crop].d;$('#days').value=S.days}
+ ALL_FLD.forEach(f=>{const v=nv(f[0],f[1],f[3],f[4]);if(v!=null)S[f[0]]=v});showErr();save('s',S)}};
+
+// ---- Module 1: Resource Allocation
 const gauss=(A,b)=>{const M=A.map((r,i)=>[...r,b[i]]),lg=[],sh=M=>M.map(r=>r.map(v=>F(v,3).padStart(9)).join(' ')).join('\n');lg.push('Augmented matrix [A | b]:\n'+sh(M));let rk=0;
  for(let c=0;c<3&&rk<3;c++){let p=rk;for(let i=rk;i<3;i++)if(Math.abs(M[i][c])>Math.abs(M[p][c]))p=i;if(Math.abs(M[p][c])<1e-10)continue;if(p!=rk){[M[p],M[rk]]=[M[rk],M[p]];lg.push(`Swap R${rk+1} ↔ R${p+1} (partial pivoting)`)}
   for(let i=rk+1;i<3;i++){const m=M[i][c]/M[rk][c];if(Math.abs(m)>1e-12){M[i]=M[i].map((v,j)=>v-m*M[rk][j]);lg.push(`R${i+1} ← R${i+1} − (${F(m,4)})·R${rk+1}\n`+sh(M))}}rk++}
@@ -148,197 +187,300 @@ function jac(A){let a=A.map(r=>[...r]),V=[[1,0,0],[0,1,0],[0,0,1]];for(let it=0;
  for(let k=0;k<3;k++){const x=a[p][k],y=a[q][k];a[p][k]=c*x-s*y;a[q][k]=s*x+c*y}for(let k=0;k<3;k++){const x=V[k][p],y=V[k][q];V[k][p]=c*x-s*y;V[k][q]=s*x+c*y}}
  const ev=[0,1,2].map(i=>a[i][i]),ord=[0,1,2].sort((i,j)=>ev[j]-ev[i]);return{ev:ord.map(i=>ev[i]),V:V.map(r=>ord.map(i=>r[i]))}}
 const A0=[[10,2,1],[2,8,1],[1,1,6]],b0=[25,22,14],RL=['Water (ML)','Fertilizer (t)','Labour (100 person-days)'];
-P.m1={h:()=>`<h1>Agricultural Resource Allocation</h1><p class=mu>Matrix Algebra</p>${info('Three plots compete for water, fertilizer and labour. How many hectares of each plot can be fully served by the stock available?','Matrix representation, echelon form, rank, consistency (Rouché–Capelli), Gauss elimination, Gauss–Seidel iteration, eigenvalues/eigenvectors and eigen-decomposition','A·x = b ;  A = P·D·Pᵀ (A symmetric) ;  xᵢ⁽ᵏ⁺¹⁾ = ( bᵢ − Σ_{j&lt;i} aᵢⱼxⱼ⁽ᵏ⁺¹⁾ − Σ_{j&gt;i} aᵢⱼxⱼ⁽ᵏ⁾ ) / aᵢᵢ','aᵢⱼ = resource i used per hectare of plot j · bᵢ = stock of resource i · xⱼ = hectares served in plot j. Coefficients are illustrative.')}
-<div class=card><h3>Input matrix [A | b]</h3><div class=tbl><table><tr><th>Resource</th><th>Plot A</th><th>Plot B</th><th>Plot C</th><th>b (stock)</th></tr>${A0.map((r,i)=>`<tr><td>${RL[i]}</td>${[...r,b0[i]].map((v,j)=>`<td><input id="a${i}${j}" type=number step=any value="${v}"></td>`).join('')}</tr>`).join('')}</table></div><div id=er class=er></div></div><div id=o1></div>`,
-r:()=>{err=[];const A=[0,1,2].map(i=>[0,1,2].map(j=>nv(`a${i}${j}`,'Entry',-1e4,1e4))),b=[0,1,2].map(i=>nv(`a${i}3`,'b',-1e4,1e4));if(showErr())return;
- const g=gauss(A,b),G=gs(A,b),As=A.map((r,i)=>r.map((v,j)=>(v+A[j][i])/2)),E=jac(As),sol=g.rA==g.rAb?(g.rA==3?'Unique solution':'Infinitely many solutions (rank &lt; 3)'):'Inconsistent: no solution';
- const lam=E.ev,D=lam.map((l,i)=>lam.map((_,j)=>i==j?l:0)),rec=Math.max(...As.flatMap((r,i)=>r.map((_,j)=>Math.abs([0,1,2].reduce((s,k)=>s+E.V[i][k]*lam[k]*E.V[j][k],0)-As[i][j]))));
- $('#o1').innerHTML=`<div class=card><h3>1 · Echelon form, rank &amp; Gauss elimination</h3><pre>${g.lg.join('\n\n')}</pre><p>rank(A) = <b>${g.rA}</b>, rank([A|b]) = <b>${g.rAb}</b> → <b>${sol}</b>.</p>${g.x?`<p>Back-substitution: x = (${g.x.map(v=>F(v,4)).join(', ')}) ha</p>${br(['Plot A','Plot B','Plot C'],g.x,'ha')}<p class=mu>Interpretation: the hectares each plot can receive so that all three stocks are used exactly. ${g.x.some(v=>v<0)?'<b>A negative value is physically infeasible</b>: the stock cannot satisfy these demands.':'All values are non-negative, so this allocation is physically feasible.'}</p>`:''}</div>
- <div class=card><h3>2 · Gauss–Seidel iteration</h3>${G?`<p>Diagonally dominant: <b>${G.dd?'yes (convergence guaranteed)':'no (convergence not guaranteed)'}</b>. Result after ${G.E.length} iterations: (${G.x.map(v=>F(v,5)).join(', ')}).${g.x?` Difference from Gauss: ${F(Math.max(...g.x.map((v,i)=>Math.abs(v-G.x[i]))),8)}.`:''}</p>${tb(['k','x₁','x₂','x₃'],G.Hs.slice(0,7).map((h,k)=>[k,...h.map(v=>F(v,5))]))}${lc([{n:'log₁₀ |Δx|',c:'var(--g)',x:G.E.map((_,i)=>i+1),y:G.E.map(e=>Math.log10(Math.max(e,1e-14)))}],'iteration','log₁₀ error')}`:'<p>Zero on the diagonal: Gauss–Seidel not applicable.</p>'}</div>
- <div class=card><h3>3 · Eigenvalues, eigenvectors &amp; decomposition</h3><p>Jacobi rotations on the symmetric part Aₛ=(A+Aᵀ)/2 ${JSON.stringify(A)==JSON.stringify(A.map((r,i)=>r.map((_,j)=>A[j][i])))?'(A is symmetric)':'(A is not symmetric, so Aₛ is used)'}.</p>${tb(['','λ₁','λ₂','λ₃'],[['Eigenvalue',...lam.map(v=>F(v,4))],...[0,1,2].map(i=>[`v component ${i+1}`,...[0,1,2].map(k=>F(E.V[i][k],4))])])}<p>Check: max|P D Pᵀ − Aₛ| = ${rec.toExponential(2)}. Condition number λmax/λmin = ${F(Math.abs(lam[0]/lam[2]),3)}.</p><p class=mu>Interpretation: ${lam.every(v=>v>0)?'all eigenvalues are positive, so Aₛ is positive definite: the allocation problem is well-posed and Gauss–Seidel (for symmetric A) converges. ':'a non-positive eigenvalue means the resource coupling is degenerate or indefinite. '}The eigenvector of λ₁ marks the direction of strongest resource coupling between plots.</p></div>`;
- {const it=[],nm=['Plot A','Plot B','Plot C'],rn=['Water','Fertilizer','Labour'];let act='';
+
+P.m1={h:()=>`<h1>Resource Allocation <span class=pill>3-Plot Planner</span></h1><p class=mu>Enter your available resource stocks to see how many hectares each plot can be served.</p>
+<div class=card><h3>Available Resource Stocks</h3>
+<div class=g>
+  ${inp('a03','Water stock','25','ML',-1e4,1e4,1)}
+  ${inp('a13','Fertilizer stock','22','tonnes',-1e4,1e4,1)}
+  ${inp('a23','Labour stock','14','100 person-days',-1e4,1e4,1)}
+</div>
+<div id=er class=er></div>
+${advWrap('Advanced: Per-hectare resource usage matrix (A)',`
+  <div class=tbl><table><tr><th>Resource</th><th>Plot A</th><th>Plot B</th><th>Plot C</th></tr>
+  ${A0.map((r,i)=>`<tr><td>${RL[i]}</td>${r.map((v,j)=>`<td><input id="a${i}${j}" type=number step=any value="${v}"></td>`).join('')}</tr>`).join('')}
+  </table></div>
+`)}
+</div><div id=o1></div>`,
+r:()=>{const wasOpen=$('#o1 .math-bg')?.open;err=[];
+ const A=[0,1,2].map(i=>[0,1,2].map(j=>nv(`a${i}${j}`,'Matrix entry',-1e4,1e4))),b=[0,1,2].map(i=>nv(`a${i}3`,'Stock',-1e4,1e4));if(showErr())return;
+ const g=gauss(A,b),G=gs(A,b),As=A.map((r,i)=>r.map((v,j)=>(v+A[j][i])/2)),E=jac(As),sol=g.rA==g.rAb?(g.rA==3?'Unique solution':'Infinitely many solutions'):'Inconsistent: no solution';
+ const lam=E.ev,rec=Math.max(...As.flatMap((r,i)=>r.map((_,j)=>Math.abs([0,1,2].reduce((s,k)=>s+E.V[i][k]*lam[k]*E.V[j][k],0)-As[i][j]))));
+ const nm=['Plot A','Plot B','Plot C'],rn=['Water','Fertilizer','Labour'],it=[];let act='';
  if(g.x){const mx=g.x.indexOf(Math.max(...g.x)),neg=g.x.some(v=>v<-1e-9);
-  it.push([neg?'⚠️':'✅',`<b>Gauss elimination</b> says: ${sol}. Hectares served → ${g.x.map((v,i)=>nm[i]+' = '+F(v,2)).join(', ')}. ${neg?'A negative area is impossible, so your stocks cannot be matched exactly by these demands.':'All values are ≥ 0, so every stock can be used up exactly. '+nm[mx]+' gets the biggest share.'}`]);
-  A.forEach((r,i)=>{const u=r.map((v,j)=>v*g.x[j]),t=u.reduce((a,v)=>a+v,0),m=u.indexOf(Math.max(...u));it.push(['ℹ️',`<b>${rn[i]}:</b> ${nm[m]} consumes the most (${F(u[m],2)} of ${F(b[i],2)} units = ${F(u[m]/(t||1)*100,0)}% of total use).`])});
-  act=neg?'Increase the stock (b) of the scarce resource or reduce the per-hectare use (matrix A) until all areas become positive.':'Use these hectares as the plan: they exhaust water, fertilizer and labour with no waste.'}
- else{it.push(['⚠️',`<b>Gauss elimination</b> says: ${sol}. The resources are dependent, so there is no single unique plan.`]);act='Change one row of A (resource use per hectare) so the three resources are independent.'}
- if(G){const ok=G.E.length&&G.E[G.E.length-1]<1e-6,d=g.x?Math.max(...g.x.map((v,i)=>Math.abs(v-G.x[i]))):null;
-  it.push([ok?'✅':'⚠️',`<b>Gauss–Seidel</b> says: the matrix is ${G.dd?'diagonally dominant, so convergence is guaranteed':'not diagonally dominant, so convergence is not guaranteed'}; it ${ok?'converged in '+G.E.length+' iterations':'did NOT converge'}. ${d!=null&&ok?'It matches Gauss to '+d.toExponential(1)+', so both methods confirm the same allocation.':''} Fast convergence means each plot mainly depends on its own resource (strong diagonal).`])}
- else it.push(['⚠️','<b>Gauss–Seidel</b> cannot run because a diagonal entry is zero.']);
- const pd=lam.every(v=>v>0),cn=Math.abs(lam[0]/lam[2]),tr=lam[0]+lam[1]+lam[2],ci=E.V.map(r=>Math.abs(r[0])),dm=ci.indexOf(Math.max(...ci));
- it.push([pd?'✅':'⚠️',`<b>Eigenvalues</b> (${lam.map(v=>F(v,2)).join(', ')}) say: ${pd?'all are positive → the system is positive definite, stable and well-posed':'at least one is ≤ 0 → the system is degenerate/indefinite'}. λ₁ carries ${F(lam[0]/tr*100,0)}% of the total, so ${lam[0]/tr>.6?'one dominant coupling pattern controls most of the allocation':'no single coupling pattern dominates; the three resources are fairly balanced'}.`]);
- it.push(['ℹ️',`<b>Eigenvector of λ₁</b> is largest on ${nm[dm]} (${F(ci[dm],2)}), so that plot is the strongest driver of the resource coupling.`]);
- it.push([cn<10?'✅':cn<100?'ℹ️':'⚠️',`<b>Condition number</b> = ${F(cn,2)}: ${cn<10?'very well-conditioned, small input errors give small output errors.':cn<100?'moderately conditioned; fine, but measure inputs carefully.':'ill-conditioned; tiny changes in stock can swing the allocation a lot.'}`]);
- $('#o1').insertAdjacentHTML('beforeend',XP(it,act))}
+  it.push([neg?'⚠️':'✅',`<b>Allocation status:</b> ${neg?'Physically infeasible (one or more plots came out negative). Adjust stocks or usage rates.':'Feasible — all stocks are used cleanly with '+nm[mx]+' getting the largest share.'}`]);
+  A.forEach((r,i)=>{const u=r.map((v,j)=>v*g.x[j]),t=u.reduce((a,v)=>a+v,0),m=u.indexOf(Math.max(...u));it.push(['ℹ️',`<b>${rn[i]}:</b> ${nm[m]} uses the most (${F(u[m],2)} of ${F(b[i],2)} units = ${F(u[m]/(t||1)*100,0)}%).`])});
+  act=neg?'Increase the stock of the scarce resource or reduce per-hectare usage (under Advanced) until all plot areas are positive.':'Use these plot areas to allocate your water, fertilizer, and labour without waste.';
+ }else{it.push(['⚠️',`<b>No unique plan:</b> ${sol}.`]);act='Adjust per-hectare usage rates under Advanced so the three resources are independent.';}
+ const cn=Math.abs(lam[0]/lam[2]);
+ it.push([cn<10?'✅':cn<100?'ℹ️':'⚠️',`<b>Stability check:</b> Condition number is ${F(cn,2)} (${cn<10?'very stable':'sensitive to small input changes'}).`]);
+
+ const topHtml=g.x?`<div class=kp>${g.x.map((v,i)=>`<div><b>${F(v,2)} ha</b><span>${nm[i]}</span></div>`).join('')}<div><b>${F(g.x.reduce((a,v)=>a+v,0),2)} ha</b><span>Total served</span></div></div><div class=card><h3>Recommended Area per Plot</h3>${br(nm,g.x,'ha')}</div>`:`<div class=card><h3>Allocation Result</h3><p class=er>${sol}</p></div>`;
+ const mathHtml=`
+  ${theory('Three plots compete for water, fertilizer and labour. Find how many hectares of each plot can be served by available stocks.','Matrix Algebra: Gauss elimination, rank, Gauss–Seidel iteration, Jacobi eigen-decomposition','A·x = b ; A = P·D·Pᵀ','aᵢⱼ = resource i per ha of plot j · bᵢ = stock · xⱼ = hectares served.')}
+  <h4>1 · Gauss Elimination &amp; Rank</h4><pre>${g.lg.join('\n\n')}</pre><p>rank(A) = <b>${g.rA}</b>, rank([A|b]) = <b>${g.rAb}</b> → <b>${sol}</b>.</p>
+  <h4>2 · Gauss–Seidel Iteration</h4>${G?`<p>Diagonally dominant: <b>${G.dd?'yes':'no'}</b>. Iterations: ${G.E.length}. Result: (${G.x.map(v=>F(v,5)).join(', ')}).</p>${tb(['k','x₁','x₂','x₃'],G.Hs.slice(0,7).map((h,k)=>[k,...h.map(v=>F(v,5))]))}${lc([{n:'log₁₀ |Δx|',c:'var(--g)',x:G.E.map((_,i)=>i+1),y:G.E.map(e=>Math.log10(Math.max(e,1e-14)))}],'iteration','log₁₀ error')}`:'<p>Zero on diagonal: Gauss–Seidel not applicable.</p>'}
+  <h4>3 · Eigenvalues &amp; Decomposition (Symmetric Part)</h4>${tb(['','λ₁','λ₂','λ₃'],[['Eigenvalue',...lam.map(v=>F(v,4))],...[0,1,2].map(i=>[`v${i+1}`,...[0,1,2].map(k=>F(E.V[i][k],4))])])}<p class=mu>max|P D Pᵀ − Aₛ| = ${rec.toExponential(2)} · Condition number = ${F(cn,3)}</p>`;
+ $('#o1').innerHTML=topHtml+XP(it,act)+mathBox('Show calculation background (Matrix Algebra)',mathHtml,wasOpen);
 }};
-// ---- Module 2
-P.m2={h:()=>{const{o}=cx();return`<h1>Crop Growth &amp; Soil Moisture Prediction</h1><p class=mu>Ordinary Differential Equations</p>${info('How does root-zone moisture respond to rain and irrigation, and how does moisture limit biomass growth over the season?','First-order linear system, homogeneous / non-homogeneous equations, equivalent 2nd-order ODE, variation of parameters, diagonalisation, RK4, stability via the Jacobian','θ₁′=−k₁θ₁+I ; θ₂′=k₁₂θ₁−k₂θ₂ ⇒ θ₂″+(k₁+k₂)θ₂′+k₁k₂θ₂=k₁₂I ; B′=r·θ₁/(θ₁+h)·B(1−B/K)','θ₁,θ₂ = moisture of upper/lower layer (% vol) · k₁=0.004·T+0.01 (day⁻¹, evaporation rises with temperature, illustrative) · k₂ = drainage rate by soil type (illustrative) · I = 0.2·(rain+irrigation)/days (% vol/day; 500 mm root zone) · B biomass (t/ha) · K carrying capacity · r=13/days · h half-saturation.')}
-<div class=card><h3>Inputs (others come from Farm &amp; Inputs)</h3><div class=g>${inp('m2w','Irrigation applied',Math.round(o.w),'mm',0,5000,10)}${inp('m2h','Half-saturation h',15,'% vol',1,60)}</div><div id=er class=er></div></div><div id=o2></div>`},
-r:()=>{err=[];const w=nv('m2w','Irrigation',0,5000),h=nv('m2h','h',1,60);if(showErr())return;const s=sim(w,h),{k1,k2,k12,I,r,K,B0,D}=s,t0=S.th;
- if(Math.abs(k1-k2)<1e-6){$('#er').textContent='k₁ equals k₂ (repeated root): change temperature or soil type.';return}
+
+// ---- Module 2: Crop Growth & Moisture
+P.m2={h:()=>{const{o}=cx();return`<h1>Crop Growth &amp; Moisture <span class=pill>${S.crop}</span></h1><p class=mu>Adjust seasonal irrigation to see how soil moisture and crop biomass develop over ${S.days} days.</p>
+<div class=card><h3>Main Input</h3>
+<div class=g>${inp('m2w','Irrigation applied',Math.round(o.w),'mm',0,5000,10)}</div>
+<div id=er class=er></div>
+${advWrap('Advanced: Moisture stress parameter',`<div class=g>${inp('m2h','Half-saturation h',15,'% vol',1,60)}</div><p class=mu style="font-size:12.5px;margin-top:8px">Temperature (${S.T} °C), soil (${S.soil}), rainfall (${S.rain} mm), and duration (${S.days} days) come from Farm &amp; Inputs.</p>`)}
+</div><div id=o2></div>`},
+r:()=>{const wasOpen=$('#o2 .math-bg')?.open;err=[];const w=nv('m2w','Irrigation',0,5000),h=nv('m2h','h',1,60);if(showErr())return;
+ const s=sim(w,h),{k1,k2,k12,I,r,K,B0,D}=s,t0=S.th;
+ if(Math.abs(k1-k2)<1e-6){$('#er').textContent='Evaporation rate equals drainage rate (repeated root): slightly adjust temperature or soil type in Farm & Inputs.';return}
  const t1=t=>I/k1+(t0-I/k1)*Math.exp(-k1*t),C1=k12*t0/(k2-k1),C2=t0-C1,G=k12*I,t2=t=>G/(k1-k2)*((1-Math.exp(-k2*t))/k2-(1-Math.exp(-k1*t))/k1)+C1*Math.exp(-k1*t)+C2*Math.exp(-k2*t);
  let e1=0,e2=0;s.t.forEach((t,i)=>{e1=Math.max(e1,Math.abs(t1(t)-s.Y[i][0]));e2=Math.max(e2,Math.abs(t2(t)-s.Y[i][1]))});
- const f=v=>v/(v+h),ts=I/k1,rate=s.Y.map(y=>r*f(y[0])*y[2]*(1-y[2]/K)),pk=rate.indexOf(Math.max(...rate)),Bf=s.Y[s.Y.length-1][2];
- $('#o2').innerHTML=`<div class=card><h3>Step-by-step</h3><pre>1. Layer 1 (non-homogeneous, first order): θ₁′ + ${F(k1,4)}θ₁ = ${F(I,4)}
-   integrating factor e^(k₁t) ⇒ θ₁(t) = ${F(ts,3)} + (${F(t0,2)} − ${F(ts,3)})·e^(−${F(k1,4)}t)
-2. Layer 2 as 2nd-order ODE: θ₂″ + ${F(k1+k2,4)}θ₂′ + ${F(k1*k2,6)}θ₂ = ${F(G,5)}
-   homogeneous roots: λ = −${F(k1,4)}, −${F(k2,4)} ⇒ y₁=e^(−k₁t), y₂=e^(−k₂t), Wronskian W=(k₁−k₂)e^(−(k₁+k₂)t)
-   variation of parameters: y_p = −y₁∫y₂g/W dt + y₂∫y₁g/W dt
-   ⇒ y_p = g/(k₁−k₂)·[(1−e^(−k₂t))/k₂ − (1−e^(−k₁t))/k₁]
-   initial conditions give C₁=${F(C1,4)}, C₂=${F(C2,4)}
-3. RK4 (step 0.5 day) compared with the closed forms:
-   max|θ₁ exact − RK4| = ${e1.toExponential(2)}   max|θ₂ (VoP) − RK4| = ${e2.toExponential(2)}</pre></div>
- <div class=card><h3>Diagonalisation &amp; stability</h3><p>Linear part A = [[−k₁, 0],[k₁₂, −k₂]] has eigenvalues <b>−${F(k1,4)}</b> and <b>−${F(k2,4)}</b>, eigenvectors (${F(k1-k2,4)}, ${F(-k12,4)}) and (0, 1). Both are negative and real, so moisture converges monotonically to the stable equilibrium θ₁*=${F(ts,2)} %, θ₂*=${F(k12*ts/k2,2)} %. Time constants 1/k: ${F(1/k1,1)} and ${F(1/k2,1)} days.</p>
- <p>Biomass Jacobian at (θ₁*, K): diag(−k₁, −r·f(θ₁*)) with eigenvalues −${F(k1,4)} and −${F(r*f(ts),4)}: asymptotically stable (B→K=${K} t/ha).</p>${lc([{n:'θ₁ upper layer',c:'var(--s2)',x:s.t,y:s.Y.map(y=>y[0])},{n:'θ₂ lower layer',c:'var(--s3)',x:s.t,y:s.Y.map(y=>y[1])}],'day','soil moisture (% vol)')}</div>
- <div class=card><h3>Crop biomass</h3>${lc([{n:'B (t/ha)',c:'var(--g)',x:s.t,y:s.Y.map(y=>y[2])},{n:'dB/dt × 10',c:'var(--s3)',x:s.t,y:rate.map(v=>v*10)}],'day','biomass (t/ha)')}<p>Biomass at day ${D}: <b>${F(Bf,2)} t/ha</b>. Fastest growth at day <b>${F(s.t[pk],1)}</b> (${F(rate[pk],3)} t/ha/day).</p><p class=mu>Interpretation: moisture settles quickly, then limits the logistic growth rate through θ/(θ+h). More irrigation raises I, θ₁* and the growth rate. The parameters are illustrative, so use these curves to compare scenarios, not to predict a real harvest.</p></div>`;
- {const fe=ts/(ts+h),pkd=s.t[pk]/D,bp=Bf/K,it=[];
- it.push([ts<h?'⚠️':'✅',`<b>Soil moisture equilibrium</b> θ₁* = ${F(ts,1)}% (lower layer ${F(k12*ts/k2,1)}%). ${ts<h?'This is below the half-saturation h = '+h+'%, so water stress limits growth.':'This is above h = '+h+'%, so moisture does not strongly restrict growth.'}`]);
- it.push([fe>.6?'✅':'⚠️',`<b>Growth efficiency</b> θ/(θ+h) = ${F(fe*100,0)}%: the crop grows at ${F(fe*100,0)}% of its maximum possible rate because of moisture.`]);
- it.push(['✅',`<b>Eigenvalues</b> −${F(k1,4)} and −${F(k2,4)} are both negative and real → moisture is <b>stable</b> and settles smoothly without oscillating. Time constants ${F(1/k1,0)} and ${F(1/k2,0)} days; the soil is ~95% settled in about ${F(3/Math.min(k1,k2),0)} days.`]);
- it.push([bp>.8?'✅':'⚠️',`<b>Biomass</b> reaches ${F(Bf,2)} t/ha = ${F(bp*100,0)}% of the carrying capacity K = ${K} t/ha at day ${D}. ${bp>.8?'The crop is nearly fully grown.':'The crop is still growing; the season is short or moisture/temperature limits it.'}`]);
- it.push(['ℹ️',`<b>Fastest growth</b> at day ${F(s.t[pk],0)} (${F(pkd*100,0)}% through the season), the inflection point of the logistic curve. Water supply matters most around this time.`]);
- it.push(['ℹ️',`<b>Solver check:</b> RK4 and the exact formula differ by only ${Math.max(e1,e2).toExponential(1)}, so the numerical solution is trustworthy.`]);
- $('#o2').insertAdjacentHTML('beforeend',XP(it,fe>.6?'Current irrigation is adequate. Keep it and watch the peak-growth window.':'Increase irrigation (or choose a soil that holds water) to raise θ₁* above h and speed up growth.'))}
+ const f=v=>v/(v+h),ts=I/k1,rate=s.Y.map(y=>r*f(y[0])*y[2]*(1-y[2]/K)),pk=rate.indexOf(Math.max(...rate)),Bf=s.Y[s.Y.length-1][2],fe=ts/(ts+h),bp=Bf/K;
+ const it=[
+  [ts<h?'⚠️':'✅',`<b>Steady-state soil moisture:</b> settles near ${F(ts,1)}% (${ts<h?'below':'above'} stress threshold ${h}%).`],
+  [fe>.6?'✅':'⚠️',`<b>Growth efficiency:</b> crop grows at ${F(fe*100,0)}% of its maximum rate under current moisture.`],
+  [bp>.8?'✅':'⚠️',`<b>End-of-season biomass:</b> reaches ${F(Bf,2)} t/ha (${F(bp*100,0)}% of carrying capacity ${K} t/ha) by day ${D}.`],
+  ['ℹ️',`<b>Peak growth window:</b> fastest growth happens around day ${F(s.t[pk],0)} — keep irrigation consistent around this time.`]
+ ];
+ const act=fe>.6?'Current irrigation supports healthy growth. Maintain steady watering around the peak growth window.':'Increase irrigation to raise soil moisture above the stress threshold and accelerate biomass growth.';
+
+ const mainHtml=`<div class=kp>
+  <div><b>${F(Bf,2)} t/ha</b><span>Biomass at day ${D}</span></div>
+  <div><b>${F(ts,1)}%</b><span>Steady soil moisture</span></div>
+  <div><b>Day ${F(s.t[pk],0)}</b><span>Fastest growth day</span></div>
+  <div><b>${F(fe*100,0)}%</b><span>Moisture efficiency</span></div>
+ </div>
+ <div class=g2>
+  <div class=card><h3>Soil Moisture Over Season</h3>${lc([{n:'Upper layer θ₁',c:'var(--s2)',x:s.t,y:s.Y.map(y=>y[0])},{n:'Lower layer θ₂',c:'var(--s3)',x:s.t,y:s.Y.map(y=>y[1])}],'day','moisture (% vol)')}</div>
+  <div class=card><h3>Crop Biomass Growth</h3>${lc([{n:'Biomass (t/ha)',c:'var(--g)',x:s.t,y:s.Y.map(y=>y[2])},{n:'Growth rate ×10',c:'var(--s3)',x:s.t,y:rate.map(v=>v*10)}],'day','biomass (t/ha)')}</div>
+ </div>`;
+ const mathHtml=`
+  ${theory('Track root-zone moisture response to rain/irrigation and moisture-limited logistic biomass growth.','Ordinary Differential Equations: 1st/2nd order linear ODEs, Variation of Parameters, RK4, Jacobian stability','θ₁′=−k₁θ₁+I ; θ₂′=k₁₂θ₁−k₂θ₂ ; B′=r·(θ₁/(θ₁+h))·B(1−B/K)','k₁=0.004T+0.01 · k₂=soil drainage · I=0.2(rain+w)/days · K=carrying capacity.')}
+  <pre>1. Layer 1: θ₁(t) = ${F(ts,3)} + (${F(t0,2)} − ${F(ts,3)})·e^(−${F(k1,4)}t)
+2. Layer 2 (2nd-order ODE): θ₂″ + ${F(k1+k2,4)}θ₂′ + ${F(k1*k2,6)}θ₂ = ${F(G,5)}
+   Roots: λ = −${F(k1,4)}, −${F(k2,4)} (both negative &amp; real → asymptotically stable)
+   Time constants: ${F(1/k1,1)} days and ${F(1/k2,1)} days
+   Variation of parameters constants: C₁=${F(C1,4)}, C₂=${F(C2,4)}
+3. Numerical accuracy (RK4 vs exact): max|Δθ₁|=${e1.toExponential(2)}, max|Δθ₂|=${e2.toExponential(2)}
+4. Biomass Jacobian eigenvalues at (θ₁*, K): −${F(k1,4)}, −${F(r*f(ts),4)}</pre>`;
+ $('#o2').innerHTML=mainHtml+XP(it,act)+mathBox('Show calculation background (Differential Equations)',mathHtml,wasOpen);
 }};
-// ---- Module 3
-P.m3={h:()=>{const p=CR[S.crop];return`<h1>Crop Yield &amp; Resource Optimisation</h1><p class=mu>Multivariate Calculus · ${S.crop}</p>${info('Given a budget, how much water and nitrogen should be applied to maximise yield?','Partial &amp; total derivatives, chain rule, Jacobian, Hessian, constrained maxima via Lagrange multipliers','Y(w,f)=Ymax(1−e^(−aw))(1−e^(−bf)) ;  L=Y−λ(c_w·w+c_f·f−B) ;  ∇L=0 ⇒ Y_w/c_w = Y_f/c_f = λ','w water (mm/ha) · f nitrogen (kg/ha) · Y yield (t/ha) · Ymax='+p.Y+' t/ha · a=2.3/'+p.W+' mm⁻¹, b=2.3/'+p.N+' (kg/ha)⁻¹. This Mitscherlich-type form with 90% response at the reference input is an illustrative modelling choice, not a fitted experimental curve.')}
-<div class=card><h3>Inputs</h3><div class=g>${inp('bph','Budget per hectare',Math.round(S.bud/S.ar),'₹/ha',0,1e6,500)}${inp('cw3','Water cost',S.cw,'₹/mm/ha',.1,1e4,.5)}${inp('cf3','Fertilizer cost',S.cf,'₹/kg N',.1,1e4,.5)}</div><p class=mu>Caps from Farm &amp; Inputs: water ≤ ${S.wa} mm, nitrogen ≤ ${S.fa} kg/ha.</p><div id=er class=er></div></div><div id=o3></div>`},
-r:()=>{err=[];const B=nv('bph','Budget',0,1e6),cw=nv('cw3','Water cost',.1,1e4),cf=nv('cf3','Fertilizer cost',.1,1e4);if(showErr())return;const p=CR[S.crop],o=opt(S.crop,B,S.wa,S.fa,cw,cf),{a,b,w,f,Y}=o,e1=Math.exp(-a*w),e2=Math.exp(-b*f),Yww=-a*o.Yw,Yff=-b*o.Yf,Ywf=p.Y*a*b*e1*e2,det=Yww*Yff-Ywf*Ywf,Dd=S.days,dY=o.Yw*w/Dd+o.Yf*f/Dd;
+
+// ---- Module 3: Yield Optimisation
+P.m3={h:()=>`<h1>Yield Optimisation <span class=pill>${S.crop}</span></h1><p class=mu>Enter your budget per hectare to find the best split between water and nitrogen fertilizer.</p>
+<div class=card><h3>Main Input</h3>
+<div class=g>${inp('bph','Budget per hectare',Math.round(S.bud/S.ar),'₹/ha',0,1e6,500)}</div>
+<div id=er class=er></div>
+${advWrap('Advanced: Unit costs &amp; caps',`<div class=g>${inp('cw3','Water cost',S.cw,'₹/mm/ha',.1,1e4,.5)}${inp('cf3','Fertilizer cost',S.cf,'₹/kg N',.1,1e4,.5)}</div><p class=mu style="font-size:12.5px;margin-top:8px">Caps from Farm &amp; Inputs: water ≤ ${S.wa} mm, nitrogen ≤ ${S.fa} kg/ha.</p>`)}
+</div><div id=o3></div>`},
+r:()=>{const wasOpen=$('#o3 .math-bg')?.open;err=[];const B=nv('bph','Budget',0,1e6),cw=nv('cw3','Water cost',.1,1e4),cf=nv('cf3','Fertilizer cost',.1,1e4);if(showErr())return;
+ const p=CR[S.crop],o=opt(S.crop,B,S.wa,S.fa,cw,cf),{a,b,w,f,Y}=o,e1=Math.exp(-a*w),e2=Math.exp(-b*f),Yww=-a*o.Yw,Yff=-b*o.Yf,Ywf=p.Y*a*b*e1*e2,det=Yww*Yff-Ywf*Ywf,Dd=S.days,dY=o.Yw*w/Dd+o.Yf*f/Dd;
  const Ew=o.Yw*w/(Y||1),Ef=o.Yf*f/(Y||1),Yp=o.fn(w*1.1,f),Yq=o.fn(w,f*1.1),capW=w>=S.wa-1e-6,capF=f>=S.fa-1e-6;
  const bs=[];for(let i=0;i<=24;i++){const bb=B*1.6*i/24;bs.push([bb,opt(S.crop,bb,S.wa,S.fa,cw,cf).Y])}
- $('#o3').innerHTML=`<div class=card><h3>Optimal feasible combination</h3><div class=kp><div><b>${F(w,1)} mm</b><span>water w*</span></div><div><b>${F(f,1)} kg/ha</b><span>nitrogen f*</span></div><div><b>${F(Y,2)} t/ha</b><span>estimated yield</span></div><div><b>${R(o.cost)}</b><span>cost per ha (budget ${R(B)})</span></div></div>
- <pre>∂Y/∂w = Ymax·a·e^(−aw)(1−e^(−bf)) = ${F(o.Yw,5)} t/ha per mm
-∂Y/∂f = Ymax·b·e^(−bf)(1−e^(−aw)) = ${F(o.Yf,5)} t/ha per kg
-Lagrange: Y_w/c_w = ${F(o.Yw/cw,6)}  vs  Y_f/c_f = ${F(o.Yf/cf,6)}  (equal at an interior optimum; λ = marginal yield per ₹)
-${capW||capF?'A resource cap binds ('+(capW?'water':'nitrogen')+'), so the KKT optimum lies on the cap and the two ratios need not match.':'No cap binds, so the budget line is the active constraint.'}
-Chain rule (linear application schedule over ${Dd} days): dY/dt = Y_w·w′ + Y_f·f′ = ${F(dY,6)} t/ha/day
-Jacobian of (Y, cost) w.r.t. (w,f): [[${F(o.Yw,5)}, ${F(o.Yf,5)}],[${cw}, ${cf}]], det = ${F(o.Yw*cf-o.Yf*cw,5)}
-Hessian: [[${F(Yww,7)}, ${F(Ywf,7)}],[${F(Ywf,7)}, ${F(Yff,7)}]], det = ${det.toExponential(2)} (${Yww<0&&det>0?'locally concave':'not concave here'}); ∇Y ≠ 0 so there is no free interior maximum: the optimum is forced onto the budget line.
-Sensitivity (elasticity): E_w = ${F(Ew,3)}, E_f = ${F(Ef,3)};  +10% water → ${F((Yp/Y-1)*100,2)}% yield, +10% nitrogen → ${F((Yq/Y-1)*100,2)}% yield</pre>
- <p class=mu>Interpretation: yield rises with diminishing returns in both inputs. The optimum spends the budget where the marginal yield per rupee is equal for water and fertilizer.</p></div>
- <div class=card><h3>Yield response surface Y(w, f) with budget line</h3><canvas id=cv3 width=420 height=320></canvas><p class=mu>Colour = yield (darker → brighter = higher). White line: budget constraint. Light-blue dot: optimum.</p></div>
- <div class=card><h3>Cost versus estimated yield</h3>${lc([{n:'optimal yield t/ha',c:'var(--g)',x:bs.map(v=>v[0]),y:bs.map(v=>v[1])}],'budget per ha (₹)','yield (t/ha)')}</div>`;
- {const it=[],yp=Y/p.Y*100,sp1=B>0?o.cost/B*100:0,rw=o.Yw/cw,rf=o.Yf/cf,more=Ew>Ef?'water':'nitrogen';
- it.push([yp>75?'✅':'ℹ️',`<b>Optimum</b>: ${F(w,0)} mm water + ${F(f,0)} kg N per ha gives ${F(Y,2)} t/ha = ${F(yp,0)}% of the crop's maximum (${p.Y} t/ha), and ${F(Y*S.ar,1)} t on ${S.ar} ha.`]);
- it.push(['ℹ️',`<b>Budget use</b>: ${F(sp1,0)}% of the ₹${Math.round(B)} per ha is spent. ${capW||capF?'A resource cap ('+(capW?'water':'nitrogen')+') binds, so extra money cannot buy more of it.':'No cap binds, so the whole budget line is used.'}`]);
- it.push(['ℹ️',`<b>Partial derivatives</b>: +1 mm water adds ${F(o.Yw,5)} t/ha; +1 kg N adds ${F(o.Yf,5)} t/ha. Per rupee: water ${F(rw,6)}, nitrogen ${F(rf,6)} ${Math.abs(rw-rf)/Math.max(rw,rf,1e-12)<.02?'→ almost equal, which is exactly the Lagrange optimum condition.':'→ unequal because a cap is active.'}`]);
- it.push(['ℹ️',`<b>Elasticity</b>: a 10% rise in ${more} helps more (water ${F((Yp/Y-1)*100,2)}%, nitrogen ${F((Yq/Y-1)*100,2)}% yield). Prioritise ${more} if extra money appears.`]);
- it.push([Yww<0&&det>0?'✅':'⚠️',`<b>Hessian</b>: ${Yww<0&&det>0?'it is negative definite (concave), so this point is a true maximum with diminishing returns, not a saddle.':'not concave here, so check the result carefully.'}`]);
- it.push(['ℹ️',`<b>λ (shadow price)</b> = ${F(Math.max(rw,rf),6)} t/ha per ₹: each extra ₹1000/ha of budget would add roughly ${F(Math.max(rw,rf)*1000,3)} t/ha.`]);
- $('#o3').insertAdjacentHTML('beforeend',XP(it,'Apply the optimal water and nitrogen per hectare shown above. Raise the budget only if the extra yield is worth more than its cost.'))}
- const cv=$('#cv3'),c=cv.getContext('2d'),w1=1.5*p.W,f1=1.5*p.N;hm(cv,o.fn,0,w1,0,f1,0,p.Y);const X=v=>v/w1*cv.width,Yy=v=>(1-v/f1)*cv.height;c.strokeStyle='#ffffff';c.lineWidth=2;c.beginPath();c.moveTo(X(0),Yy(B/cf));c.lineTo(X(B/cw),Yy(0));c.stroke();c.fillStyle='#b9deff';c.beginPath();c.arc(X(w),Yy(f),6,0,7);c.fill();c.fillStyle='#ffffff';c.font='11px sans-serif';c.fillText('water mm →',cv.width-70,cv.height-5);c.fillText('N kg/ha ↑',4,12)}};
-// ---- Module 4
+ const yp=Y/p.Y*100,more=Ew>Ef?'water':'nitrogen',rw=o.Yw/cw,rf=o.Yf/cf;
+ const it=[
+  [yp>75?'✅':'ℹ️',`<b>Best mix:</b> ${F(w,0)} mm water + ${F(f,0)} kg N per ha yields <b>${F(Y,2)} t/ha</b> (${F(yp,0)}% of ${S.crop}'s max), or <b>${F(Y*S.ar,1)} t</b> across ${S.ar} ha.`],
+  ['ℹ️',`<b>Budget usage:</b> spending ${R(o.cost)} of ${R(B)} per ha. ${capW||capF?'A supply cap ('+(capW?'water':'nitrogen')+') is limiting further spending.':'Your full budget is being utilized optimally.'}`],
+  ['ℹ️',`<b>Next rupee impact:</b> +10% ${more} gives the bigger yield boost (water +${F((Yp/Y-1)*100,2)}%, nitrogen +${F((Yq/Y-1)*100,2)}%). Each extra ₹1,000/ha adds roughly ${F(Math.max(rw,rf)*1000,3)} t/ha.`]
+ ];
+ const mainHtml=`<div class=kp>
+  <div><b>${F(w,0)} mm</b><span>Optimal water / ha</span></div>
+  <div><b>${F(f,0)} kg</b><span>Optimal nitrogen / ha</span></div>
+  <div><b>${F(Y,2)} t/ha</b><span>Estimated yield</span></div>
+  <div><b>${R(o.cost)}</b><span>Spend / ha</span></div>
+ </div>
+ <div class=g2>
+  <div class=card><h3>Yield Map &amp; Budget Line</h3><canvas id=cv3 width=420 height=300></canvas><p class=mu style="font-size:12.5px">Brighter = higher yield · White line = budget · Dot = optimal point.</p></div>
+  <div class=card><h3>Yield vs. Budget</h3>${lc([{n:'Optimal yield (t/ha)',c:'var(--g)',x:bs.map(v=>v[0]),y:bs.map(v=>v[1])}],'budget per ha (₹)','yield (t/ha)')}</div>
+ </div>`;
+ const mathHtml=`
+  ${theory('Maximise crop yield under a budget constraint on water and nitrogen.','Multivariate Calculus: partial derivatives, Lagrange multipliers, Jacobian, Hessian, elasticity','Y(w,f)=Ymax(1−e^(−aw))(1−e^(−bf)) ; Y_w/c_w = Y_f/c_f = λ','Ymax='+p.Y+' t/ha · a=2.3/'+p.W+' · b=2.3/'+p.N)}
+  <pre>∂Y/∂w = ${F(o.Yw,5)} t/ha/mm   |   ∂Y/∂f = ${F(o.Yf,5)} t/ha/kg
+Lagrange ratios: Y_w/c_w = ${F(rw,6)}  vs  Y_f/c_f = ${F(rf,6)}
+Chain rule (linear schedule over ${Dd} days): dY/dt = ${F(dY,6)} t/ha/day
+Jacobian det = ${F(o.Yw*cf-o.Yf*cw,5)}
+Hessian det = ${det.toExponential(2)} (${Yww<0&&det>0?'locally concave → true maximum':'not concave here'})
+Elasticities: E_w = ${F(Ew,3)}, E_f = ${F(Ef,3)}</pre>`;
+ $('#o3').innerHTML=mainHtml+XP(it,'Apply the optimal water and nitrogen amounts above. Increase budget only if the extra yield value exceeds the input cost.')+mathBox('Show calculation background (Multivariate Calculus)',mathHtml,wasOpen);
+
+ const cv=$('#cv3'),c=cv.getContext('2d'),w1=1.5*p.W,f1=1.5*p.N;hm(cv,o.fn,0,w1,0,f1,0,p.Y);const X=v=>v/w1*cv.width,Yy=v=>(1-v/f1)*cv.height;c.strokeStyle='#ffffff';c.lineWidth=2;c.beginPath();c.moveTo(X(0),Yy(B/cf));c.lineTo(X(B/cw),Yy(0));c.stroke();c.fillStyle='#b9deff';c.beginPath();c.arc(X(w),Yy(f),6,0,7);c.fill();c.fillStyle='#ffffff';c.font='11px sans-serif';c.fillText('water mm →',cv.width-70,cv.height-5);c.fillText('N kg/ha ↑',4,12);
+}};
+
+// ---- Module 4: Moisture Distribution
 const Mf=(x,y)=>S.th+12*Math.exp(-((x-30)**2+(y-65)**2)/450)-6*Math.exp(-((x-75)**2+(y-25)**2)/600);
 const gr=(f,x,y,h=.01)=>[(f(x+h,y)-f(x-h,y))/(2*h),(f(x,y+h)-f(x,y-h))/(2*h)],Ff=(x,y)=>gr(Mf,x,y).map(v=>-v);
-P.m4={h:()=>`<h1>Soil Moisture Distribution &amp; Irrigation Analysis</h1><p class=mu>Vector Calculus</p>${info('How is moisture spread over a 100 m × 100 m field, in which direction does it change fastest, and how does a moving irrigation boom travel?','Scalar field, gradient, directional derivative, divergence, curl, Laplacian; velocity, acceleration, unit tangent and unit normal of a space curve','∇M=(M_x,M_y) ; D_u M=∇M·u ; div F=∂F₁/∂x+∂F₂/∂y ; curl F=∂F₂/∂x−∂F₁/∂y ; ∇²M=M_xx+M_yy ; r(t)=(50+R cos ωt, 50+R sin ωt)','M(x,y) = base + 12e^(−((x−30)²+(y−65)²)/450) − 6e^(−((x−75)²+(y−25)²)/600) (% vol), a <b>mathematically defined illustrative field</b> with a wet spot and a dry patch, not measured data. F=−∇M is the direction moisture would tend to diffuse (a Fick/Darcy-style flux direction), not measured irrigation flow. G=ω(−(y−50), x−50) is a rotational example field.')}
-<div class=card><div class=g>${inp('px','Point x',40,'m',0,100)}${inp('py','Point y',55,'m',0,100)}${inp('an','Direction angle',45,'°',0,360)}${inp('tt','Boom time t',20,'min',0,200)}${inp('om','Swirl ω of G',.02,'s⁻¹',-1,1,.01)}</div><div id=er class=er></div></div><div id=o4></div>`,
-r:()=>{err=[];const px=nv('px','x',0,100),py=nv('py','y',0,100),an=nv('an','angle',0,360),tt=nv('tt','t',0,200),om=nv('om','ω',-1,1);if(showErr())return;
+
+P.m4={h:()=>`<h1>Moisture Distribution <span class=pill>100m × 100m Field</span></h1><p class=mu>Pick any point on your field and boom time to inspect wet/dry zones and irrigation movement.</p>
+<div class=card><h3>Main Inputs</h3>
+<div class=g>
+  ${inp('px','Field point X',40,'m',0,100)}
+  ${inp('py','Field point Y',55,'m',0,100)}
+  ${inp('tt','Irrigation boom time',20,'min',0,200)}
+</div>
+<div id=er class=er></div>
+${advWrap('Advanced: Direction &amp; rotational field settings',`<div class=g>${inp('an','Walk direction angle',45,'°',0,360)}${inp('om','Swirl ω of test field G',.02,'s⁻¹',-1,1,.01)}</div>`)}
+</div><div id=o4></div>`,
+r:()=>{const wasOpen=$('#o4 .math-bg')?.open;err=[];const px=nv('px','X',0,100),py=nv('py','Y',0,100),an=nv('an','angle',0,360),tt=nv('tt','time',0,200),om=nv('om','ω',-1,1);if(showErr())return;
  const hh=.5,Mx=gr(Mf,px,py),lp=(Mf(px+hh,py)+Mf(px-hh,py)+Mf(px,py+hh)+Mf(px,py-hh)-4*Mf(px,py))/(hh*hh),dv=(Ff(px+hh,py)[0]-Ff(px-hh,py)[0]+Ff(px,py+hh)[1]-Ff(px,py-hh)[1])/(2*hh),cl=(Ff(px+hh,py)[1]-Ff(px-hh,py)[1]-Ff(px,py+hh)[0]+Ff(px,py-hh)[0])/(2*hh);
  const u=[Math.cos(an*Math.PI/180),Math.sin(an*Math.PI/180)],Du=Mx[0]*u[0]+Mx[1]*u[1],mg=Math.hypot(...Mx),Rr=30,wb=.05,c=Math.cos(wb*tt),s=Math.sin(wb*tt),bx=50+Rr*c,by=50+Rr*s;
  const Gc=(x,y)=>[-om*(y-50),om*(x-50)],dG=(Gc(px+hh,py)[0]-Gc(px-hh,py)[0]+Gc(px,py+hh)[1]-Gc(px,py-hh)[1])/(2*hh),cG=(Gc(px+hh,py)[1]-Gc(px-hh,py)[1]-Gc(px,py+hh)[0]+Gc(px,py-hh)[0])/(2*hh);
  const q=[0,0,0,0],n=[0,0,0,0];for(let i=0;i<50;i++)for(let j=0;j<50;j++){const k=(i<25?0:1)+(j<25?0:2);q[k]+=Mf(i*2+1,j*2+1);n[k]++}
- $('#o4').innerHTML=`<div class=card><h3>Moisture heatmap, gradient / vector field F=−∇M, boom path</h3><canvas id=cv4 width=420 height=420></canvas><p class=mu>Arrows: F=−∇M (toward drier soil). White arrow: your direction u. Blue and pale-blue arrows at the boom: unit tangent T and unit normal N.</p></div>
- <div class=card><h3>Results at (${px}, ${py}) m</h3><pre>M = ${F(Mf(px,py),3)} % vol
-∇M = (${F(Mx[0],5)}, ${F(Mx[1],5)}) % per m,  |∇M| = ${F(mg,5)} (steepest rise, bearing ${F(Math.atan2(Mx[1],Mx[0])*180/Math.PI,1)}°)
-D_u M (u at ${an}°) = ∇M·u = ${F(Du,5)} % per m
-∇²M = ${F(lp,6)}   div(−∇M) = ${F(dv,6)}  (identity div(−∇M) = −∇²M holds)
-curl(−∇M) = ${F(cl,8)}  (≈ 0: a gradient field is conservative)
-Rotational field G: div G = ${F(dG,6)}, curl G = ${F(cG,6)}  (exact: 0 and 2ω = ${F(2*om,6)})</pre>
- <p class=mu>Interpretation: ${lp>0?'∇²M>0: this point is drier than its surroundings on average and will tend to gain moisture.':'∇²M<0: this point is wetter than its surroundings on average and will tend to lose moisture by diffusion.'} Zero curl means moisture-driven flux has no circulation; only the rotational field G has any.</p></div>
- <div class=card><h3>Irrigation boom r(t), R=${Rr} m, ω=${wb} rad/min, t=${tt} min</h3><pre>r = (${F(bx,2)}, ${F(by,2)}) m   M at boom = ${F(Mf(bx,by),2)} %
-v = r′ = (${F(-Rr*wb*s,4)}, ${F(Rr*wb*c,4)}) m/min, speed = Rω = ${F(Rr*wb,4)} m/min
-a = r″ = (${F(-Rr*wb*wb*c,5)}, ${F(-Rr*wb*wb*s,5)}) m/min², |a| = Rω² = ${F(Rr*wb*wb,5)}
-T = v/|v| = (${F(-s,4)}, ${F(c,4)})     N = T′/|T′| = (${F(-c,4)}, ${F(-s,4)}) (points to the field centre)
-curvature κ = 1/R = ${F(1/Rr,4)} m⁻¹ ,  a = (dv/dt)T + κv²N with dv/dt = 0</pre></div>
- <div class=card><h3>Spatial moisture comparison (quadrant means)</h3>${br(['SW','SE','NW','NE'],q.map((v,i)=>v/n[i]),'%')}</div>`;
- {const it=[],dirn=Math.atan2(Mx[1],Mx[0])*180/Math.PI;
- it.push(['ℹ️',`<b>Moisture at (${px},${py}) m</b> is ${F(Mf(px,py),2)}% (field base ${S.th}%).`]);
- it.push(['ℹ️',`<b>Gradient</b> |∇M| = ${F(mg,4)} % per m, pointing at ${F(dirn,0)}°: moisture rises fastest that way, so water flows/diffuses the opposite way (along −∇M).`]);
- it.push([Du>0?'ℹ️':'ℹ️',`<b>Directional derivative</b>: walking at ${an}° moisture ${Du>0?'increases':'decreases'} by ${F(Math.abs(Du),4)} % per m${Math.abs(Du)<1e-4?' (almost flat, you are walking along a contour).':'.'}`]);
- it.push([lp<0?'⚠️':'✅',`<b>Laplacian</b> ∇²M = ${F(lp,5)}: ${lp<0?'this spot is a local wet peak, so it loses water to neighbours; irrigate surrounding drier areas.':'this spot is drier than its surroundings, so it gains water from neighbours; it is a good place for extra irrigation.'}`]);
- it.push(['✅',`<b>Curl</b> of −∇M ≈ ${F(cl,6)} ≈ 0: moisture-driven flow has no swirl (conservative field). <b>Divergence</b> = ${F(dv,5)}: ${dv>0?'water spreads out of here (source).':'water collects here (sink).'}`]);
- it.push(['ℹ️',`<b>Rotating field G</b>: div = ${F(dG,4)} (no net spreading), curl = ${F(cG,4)} = 2ω, a pure rotation like the boom's motion.`]);
- it.push(['ℹ️',`<b>Boom</b> at (${F(bx,1)}, ${F(by,1)}) m moves at ${F(Rr*wb,2)} m/min with centripetal acceleration ${F(Rr*wb*wb,4)} (always toward the centre, perpendicular to velocity). The soil under it is ${F(Mf(bx,by),1)}%.`]);
- const mq=q.map((v,i)=>v/n[i]),nmq=['SW','SE','NW','NE'],dr=mq.indexOf(Math.min(...mq));
- it.push(['⚠️',`<b>Driest quadrant</b> is ${nmq[dr]} (${F(mq[dr],1)}%): aim extra irrigation there.`]);
- $('#o4').insertAdjacentHTML('beforeend',XP(it,'Irrigate the driest quadrant and avoid the wet peak; use the boom path to reach dry zones.'))}
- const cv=$('#cv4'),g=cv.getContext('2d');let lo=1e9,hi=-1e9;for(let i=0;i<=40;i++)for(let j=0;j<=40;j++){const v=Mf(i*2.5,j*2.5);lo=Math.min(lo,v);hi=Math.max(hi,v)}hm(cv,Mf,0,100,0,100,lo,hi);const X=v=>v*4.2,Yy=v=>(100-v)*4.2;
+ const mq=q.map((v,i)=>v/n[i]),nmq=['SW','SE','NW','NE'],dr=mq.indexOf(Math.min(...mq)),wt=mq.indexOf(Math.max(...mq));
+ const it=[
+  ['ℹ️',`<b>Selected spot (${px}, ${py}) m:</b> soil moisture is <b>${F(Mf(px,py),1)}%</b> (field base ${S.th}%).`],
+  [lp<0?'⚠️':'✅',`<b>Local condition:</b> ${lp<0?'This spot is wetter than its surroundings and naturally drains outward.':'This spot is drier than its surroundings — a good candidate for targeted irrigation.'}`],
+  ['⚠️',`<b>Driest zone:</b> the <b>${nmq[dr]}</b> quadrant averages ${F(mq[dr],1)}% (wettest is ${nmq[wt]} at ${F(mq[wt],1)}%).`],
+  ['ℹ️',`<b>Boom position:</b> at (${F(bx,1)}, ${F(by,1)}) m moving at ${F(Rr*wb,2)} m/min over soil with ${F(Mf(bx,by),1)}% moisture.`]
+ ];
+ const mainHtml=`<div class=kp>
+  <div><b>${F(Mf(px,py),1)}%</b><span>Moisture at (${px}, ${py})</span></div>
+  <div><b>${nmq[dr]} (${F(mq[dr],1)}%)</b><span>Driest quadrant</span></div>
+  <div><b>${F(Mf(bx,by),1)}%</b><span>Moisture under boom</span></div>
+  <div><b>${F(Rr*wb,2)} m/min</b><span>Boom speed</span></div>
+ </div>
+ <div class=g2>
+  <div class=card><h3>Field Moisture Map &amp; Boom Path</h3><canvas id=cv4 width=380 height=380></canvas><p class=mu style="font-size:12.5px">Dark = dry · Bright = wet · Arrows point toward drier soil · Dashed circle = boom path.</p></div>
+  <div class=card><h3>Average Moisture by Quadrant</h3>${br(nmq,mq,'%')}<p class=mu style="margin-top:14px;font-size:13px">Use this breakdown to direct extra water to the driest quadrant (${nmq[dr]}) and avoid overwatering the ${nmq[wt]} zone.</p></div>
+ </div>`;
+ const mathHtml=`
+  ${theory('Analyse a 2D soil moisture scalar field, diffusive flow vectors, and circular irrigation boom motion.','Vector Calculus: gradient ∇M, directional derivative, Laplacian ∇²M, div, curl, tangent/normal vectors','∇M=(M_x,M_y) ; D_u M=∇M·u ; div(−∇M)=−∇²M ; r(t)=(50+R cos ωt, 50+R sin ωt)','Illustrative 100 m × 100 m moisture field with a wet spot and dry patch.')}
+  <pre>Point (${px}, ${py}) m:
+M = ${F(Mf(px,py),3)}%  |  ∇M = (${F(Mx[0],5)}, ${F(Mx[1],5)}), |∇M| = ${F(mg,5)}
+D_u M (${an}°) = ${F(Du,5)} %/m
+∇²M = ${F(lp,6)}  |  div(−∇M) = ${F(dv,6)}  |  curl(−∇M) = ${F(cl,8)} (≈0 conservative)
+Rotational field G: div G = ${F(dG,6)}, curl G = ${F(cG,6)} (exact 2ω = ${F(2*om,6)})
+
+Boom at t = ${tt} min (R=${Rr} m, ω=${wb} rad/min):
+r = (${F(bx,2)}, ${F(by,2)}) m  |  v = (${F(-Rr*wb*s,4)}, ${F(Rr*wb*c,4)}) m/min
+a = (${F(-Rr*wb*wb*c,5)}, ${F(-Rr*wb*wb*s,5)}) m/min²  |  κ = ${F(1/Rr,4)} m⁻¹
+T = (${F(-s,4)}, ${F(c,4)})  |  N = (${F(-c,4)}, ${F(-s,4)})</pre>`;
+ $('#o4').innerHTML=mainHtml+XP(it,`Prioritise irrigation in the ${nmq[dr]} quadrant and ease off around the wet spot in ${nmq[wt]}.`)+mathBox('Show calculation background (Vector Calculus)',mathHtml,wasOpen);
+
+ const cv=$('#cv4'),g=cv.getContext('2d'),sc=cv.width/100;let lo=1e9,hi=-1e9;for(let i=0;i<=40;i++)for(let j=0;j<=40;j++){const v=Mf(i*2.5,j*2.5);lo=Math.min(lo,v);hi=Math.max(hi,v)}hm(cv,Mf,0,100,0,100,lo,hi);const X=v=>v*sc,Yy=v=>(100-v)*sc;
  let mm=0;for(let i=0;i<10;i++)for(let j=0;j<10;j++)mm=Math.max(mm,Math.hypot(...Ff(5+i*10,5+j*10)));
- for(let i=0;i<10;i++)for(let j=0;j<10;j++){const x=5+i*10,y=5+j*10,v=Ff(x,y),l=26*Math.hypot(...v)/mm,a=Math.atan2(v[1],v[0]);if(l>2)arw(g,X(x),Yy(y),l*Math.cos(a),-l*Math.sin(a),'#ffffff')}
- g.strokeStyle='rgba(255,255,255,.8)';g.setLineDash([4,3]);g.beginPath();g.arc(X(50),Yy(50),Rr*4.2,0,7);g.stroke();g.setLineDash([]);g.fillStyle='#fff';g.beginPath();g.arc(X(bx),Yy(by),5,0,7);g.fill();arw(g,X(bx),Yy(by),-s*38,-c*38,'#5baff9');arw(g,X(bx),Yy(by),-c*38,s*38,'#eaf6ff');
- g.fillStyle='#b9deff';g.beginPath();g.arc(X(px),Yy(py),5,0,7);g.fill();arw(g,X(px),Yy(py),u[0]*40,-u[1]*40,'#fff')}};
-// ---- Module 5
-P.m5={h:()=>`<h1>Total Agricultural Resource Consumption</h1><p class=mu>Integral Calculus</p>${info('How much water is applied over a season, how much biomass accumulates, and how do we use probability models for rainfall and soil saturation?','Definite and improper integrals, Simpson’s rule, reduction formula (Wallis), Gamma and Beta functions, probability densities','Q(T)=∫₀ᵀ q(t)dt ;  ∫₀^∞ P₀e^(−t/τ)dt = P₀τ ;  Γ(z)=∫₀^∞ x^(z−1)e^(−x)dx ;  B(α,β)=∫₀¹ t^(α−1)(1−t)^(β−1)dt = Γ(α)Γ(β)/Γ(α+β) ;  Iₙ=∫₀^(π/2) sinⁿx dx = ((n−1)/n)·Iₙ₋₂','q(t)=q₀(1+A sin(2πt/P)) irrigation rate (mm/day) · T = cultivation days · 1 mm over 1 ha = 10 m³ · P₀ (mm/day) and τ (days) describe an exponentially decaying storm · Gamma(k,θ) models daily rainfall · Beta(α,β) models relative soil saturation. All parameters illustrative.')}
-<div class=card><div class=g>${inp('q0','Base irrigation rate q₀',5,'mm/day',0,100,.5)}${inp('am','Amplitude A',.4,'0–1',0,1,.05)}${inp('pe','Period P',30,'days',2,120)}${inp('P0','Initial storm rate P₀',40,'mm/day',1,500)}${inp('ta','Decay time τ',3,'days',.2,60,.2)}${inp('gk','Gamma shape k',2,'≥1',1,10,.5)}${inp('gt','Gamma scale θ',6,'mm',.5,50,.5)}${inp('gc','Rain threshold c',15,'mm',1,200)}${inp('al','Beta α',3,'≥1',1,20,.5)}${inp('be','Beta β',2,'≥1',1,20,.5)}${inp('nn','Wallis n up to',8,'0–12',0,12)}</div><div id=er class=er></div></div><div id=o5></div>`,
-r:()=>{err=[];const q0=nv('q0','q0',0,100),am=nv('am','A',0,1),pe=nv('pe','P',2,120),P0=nv('P0','P0',1,500),ta=nv('ta','tau',.2,60),k=nv('gk','k',1,10),th=nv('gt','theta',.5,50),c=nv('gc','c',1,200),al=nv('al','alpha',1,20),be=nv('be','beta',1,20),N=nv('nn','n',0,12);if(showErr())return;
+ for(let i=0;i<10;i++)for(let j=0;j<10;j++){const x=5+i*10,y=5+j*10,v=Ff(x,y),l=22*Math.hypot(...v)/mm,a=Math.atan2(v[1],v[0]);if(l>2)arw(g,X(x),Yy(y),l*Math.cos(a),-l*Math.sin(a),'#ffffff')}
+ g.strokeStyle='rgba(255,255,255,.8)';g.setLineDash([4,3]);g.beginPath();g.arc(X(50),Yy(50),Rr*sc,0,7);g.stroke();g.setLineDash([]);g.fillStyle='#fff';g.beginPath();g.arc(X(bx),Yy(by),5,0,7);g.fill();arw(g,X(bx),Yy(by),-s*34,-c*34,'#5baff9');arw(g,X(bx),Yy(by),-c*34,s*34,'#eaf6ff');
+ g.fillStyle='#b9deff';g.beginPath();g.arc(X(px),Yy(py),5,0,7);g.fill();arw(g,X(px),Yy(py),u[0]*34,-u[1]*34,'#fff');
+}};
+
+// ---- Module 5: Resource Consumption
+P.m5={h:()=>`<h1>Resource Consumption <span class=pill>${S.days} Days</span></h1><p class=mu>Estimate total seasonal irrigation water, storm depth, and heavy-rain risk from 3 main numbers.</p>
+<div class=card><h3>Main Inputs</h3>
+<div class=g>
+  ${inp('q0','Daily irrigation rate',5,'mm/day',0,100,.5)}
+  ${inp('P0','Peak storm rate',40,'mm/day',1,500)}
+  ${inp('gc','Heavy-rain threshold',15,'mm/day',1,200)}
+</div>
+<div id=er class=er></div>
+${advWrap('Advanced: Schedule wave, storm decay &amp; probability distributions',`
+  <div class=g>
+    ${inp('am','Irrigation wave amplitude A',.4,'0–1',0,1,.05)}
+    ${inp('pe','Irrigation cycle period P',30,'days',2,120)}
+    ${inp('ta','Storm decay time τ',3,'days',.2,60,.2)}
+    ${inp('gk','Gamma shape k',2,'≥1',1,10,.5)}
+    ${inp('gt','Gamma scale θ',6,'mm',.5,50,.5)}
+    ${inp('al','Beta soil α',3,'≥1',1,20,.5)}
+    ${inp('be','Beta soil β',2,'≥1',1,20,.5)}
+    ${inp('nn','Wallis n up to',8,'0–12',0,12)}
+  </div>
+`)}
+</div><div id=o5></div>`},
+r:()=>{const wasOpen=$('#o5 .math-bg')?.open;err=[];const q0=nv('q0','Daily rate',0,100),am=nv('am','A',0,1),pe=nv('pe','P',2,120),P0=nv('P0','Storm rate',1,500),ta=nv('ta','tau',.2,60),k=nv('gk','k',1,10),th=nv('gt','theta',.5,50),c=nv('gc','Threshold',1,200),al=nv('al','alpha',1,20),be=nv('be','beta',1,20),N=nv('nn','n',0,12);if(showErr())return;
  const T=S.days,q=t=>q0*(1+am*Math.sin(2*Math.PI*t/pe)),Q=t=>q0*(t+am*pe/(2*Math.PI)*(1-Math.cos(2*Math.PI*t/pe))),num=sp(q,0,T),ex=Q(T);
  const K=CR[S.crop].K,rr=13/T*.67,B0=.02*K,Bf=t=>K/(1+(K/B0-1)*Math.exp(-rr*t)),g=t=>{const b=Bf(t);return rr*b*(1-b/K)},ib=sp(g,0,T);
  const L=th*(k+40),pdf=x=>x**(k-1)*Math.exp(-x/th)/(gam(k)*th**k),Pex=1-sp(pdf,0,c,2000),mean=sp(x=>x*pdf(x),0,L,4000),Bt=gam(al)*gam(be)/gam(al+be),Bn=sp(t=>t**(al-1)*(1-t)**(be-1),0,1,2000),bpdf=t=>t**(al-1)*(1-t)**(be-1)/Bt,Ps=1-sp(bpdf,0,.6,2000);
- let w=[Math.PI/2,1];for(let n=2;n<=12;n++)w[n]=(n-1)/n*w[n-2];const ts=[],cs=[];for(let i=0;i<=60;i++){ts.push(T*i/60);cs.push(Q(T*i/60))}const xs=[],ys=[];for(let i=0;i<=80;i++){const x=th*(k+8)*i/80;xs.push(x);ys.push(pdf(x))}
- const exI=k==Math.round(k)?Math.exp(-c/th)*Array.from({length:k},(_,i)=>(c/th)**i/[...Array(i)].reduce((p,_,j)=>p*(j+1),1)).reduce((a,b)=>a+b,0):null;
- $('#o5').innerHTML=`<div class=card><h3>1 · Total irrigation water (definite integral)</h3><pre>Q(T) = ∫₀^${T} ${q0}(1 + ${am}·sin(2πt/${pe})) dt
-     = q₀[T + A·P/(2π)·(1 − cos(2πT/P))] = ${F(ex,3)} mm   (exact)
-Simpson (n=400) = ${F(num,3)} mm   |error| = ${Math.abs(num-ex).toExponential(2)}
-Volume on ${S.ar} ha = ${F(ex,2)} × ${S.ar} × 10 = ${Math.round(ex*S.ar*10).toLocaleString()} m³</pre>${lc([{n:'cumulative water Q(t) mm',c:'var(--s2)',x:ts,y:cs}],'day','mm')}</div>
- <div class=card><h3>2 · Accumulated biomass from a growth-rate function</h3><pre>g(t) = r·B(1 − B/K), B logistic, r = ${F(rr,4)}/day, K = ${K} t/ha, B₀ = ${F(B0,3)}
-∫₀^${T} g dt (Simpson) = ${F(ib,4)} t/ha     B(T) − B(0) = ${F(Bf(T)-B0,4)} t/ha   (Fundamental Theorem of Calculus)</pre></div>
- <div class=card><h3>3 · Improper integral: decaying storm</h3>${tb(['Upper limit','∫₀^L P₀e^(−t/τ)dt (mm)','Exact limit P₀τ'],[2,5,10,40].map(m=>[m+'τ',F(sp(t=>P0*Math.exp(-t/ta),0,m*ta,2000),4),F(P0*ta,4)]))}<p class=mu>The integral converges to P₀τ = ${F(P0*ta,2)} mm: total storm depth is finite even though the storm never formally ends.</p></div>
- <div class=card><h3>4 · Gamma &amp; Beta functions, probability examples</h3><pre>Γ(${k}) = ${F(gam(k),6)}      [Γ(½)² = ${F(gam(.5)**2,6)} = π = ${F(Math.PI,6)}]
-Gamma rainfall pdf: ∫pdf = ${F(sp(pdf,0,L,4000),6)} (≈1), mean = ${F(mean,4)} (exact kθ = ${F(k*th,4)})
-P(daily rain > ${c} mm) = 1 − ∫₀^${c} pdf = ${F(Pex,5)}${exI!=null?`   closed form (integer k) = ${F(exI,5)}`:''}
-B(${al},${be}) = Γ(α)Γ(β)/Γ(α+β) = ${F(Bt,6)}   numeric ∫ = ${F(Bn,6)}
-Soil saturation s ~ Beta: mean = ${F(al/(al+be),4)},  P(s > 0.6) = ${F(Ps,4)}</pre>${lc([{n:'Gamma rainfall pdf',c:'var(--s2)',x:xs,y:ys}],'daily rainfall (mm)','density')}</div>
- <div class=card><h3>5 · Reduction formula (Wallis)</h3>${tb(['n','Iₙ by reduction','½·B((n+1)/2, ½)','Simpson'],Array.from({length:N+1},(_,n)=>[n,F(w[n],6),F(.5*gam((n+1)/2)*gam(.5)/gam(n/2+1),6),F(sp(x=>Math.sin(x)**n,0,Math.PI/2,400),6)]))}<p class=mu>Three independent methods agree. Such integrals normalise sinⁿ-shaped daily evaporation or radiation profiles.</p></div>`;
- {const it=[],rdepth=ex+0;
- it.push(['✅',`<b>Total irrigation</b> over ${T} days is ${F(ex,1)} mm (≈ ${Math.round(ex*S.ar*10).toLocaleString()} m³ for ${S.ar} ha). Simpson's rule agrees with the exact integral (error ${Math.abs(num-ex).toExponential(1)}). ${ex+S.rain>CR[S.crop].W?'With rainfall ('+S.rain+' mm) this meets the '+S.crop+' reference demand ('+CR[S.crop].W+' mm).':'Even with rainfall ('+S.rain+' mm) this is below the '+S.crop+' reference demand ('+CR[S.crop].W+' mm): the crop may be water-short.'}`]);
- it.push(['ℹ️',`<b>Biomass integral</b>: the area under the growth rate equals ${F(ib,2)} t/ha, which equals B(T) − B(0) (Fundamental Theorem of Calculus).`]);
- it.push(['✅',`<b>Improper integral</b>: the storm adds P₀τ = ${F(P0*ta,1)} mm in total, a finite amount, even though it decays forever. About 95% falls within 3τ = ${F(3*ta,1)} days.`]);
- it.push([Pex>.3?'⚠️':'ℹ️',`<b>Gamma rainfall</b>: average rainy-day rainfall is ${F(k*th,1)} mm; the chance a day exceeds ${c} mm is ${F(Pex*100,1)}% (${Pex>.3?'heavy rain is common, so plan drainage':'heavy rain is rare'}).`]);
- it.push([Ps>.5?'⚠️':'ℹ️',`<b>Beta soil saturation</b>: mean ${F(al/(al+be)*100,0)}% saturated; chance saturation exceeds 60% is ${F(Ps*100,1)}%${Ps>.5?', so waterlogging risk is high.':'.'}`]);
- it.push(['✅',`<b>Gamma/Beta/Wallis</b>: B(${al},${be}) = ${F(Bt,4)} from Γ functions matches its integral (${F(Bn,4)}); Wallis reduction, Beta form and Simpson give the same Iₙ, so the special-function formulas are verified.`]);
- $('#o5').insertAdjacentHTML('beforeend',XP(it,'Use the total-water figure for pump/tank sizing, and the Gamma/Beta probabilities for risk planning.'))}
+ let w=[Math.PI/2,1];for(let n=2;n<=12;n++)w[n]=(n-1)/n*w[n-2];
+ const ts=[],cs=[];for(let i=0;i<=60;i++){ts.push(T*i/60);cs.push(Q(T*i/60))}
+ const xs=[],ys=[];for(let i=0;i<=80;i++){const x=th*(k+8)*i/80;xs.push(x);ys.push(pdf(x))}
+ const vol=Math.round(ex*S.ar*10);
+ const it=[
+  ['✅',`<b>Seasonal water total:</b> ${F(ex,0)} mm (${vol.toLocaleString()} m³ for ${S.ar} ha). ${ex+S.rain>=CR[S.crop].W?'Combined with rainfall ('+S.rain+' mm), this covers '+S.crop+'’s reference need ('+CR[S.crop].W+' mm).':'Even with rainfall ('+S.rain+' mm), this is below '+S.crop+'’s reference need ('+CR[S.crop].W+' mm).'}`],
+  ['ℹ️',`<b>Storm total:</b> a decaying storm starting at ${P0} mm/day delivers ~${F(P0*ta,1)} mm total (95% within ${F(3*ta,1)} days).`],
+  [Pex>.3?'⚠️':'✅',`<b>Heavy-rain chance:</b> ${F(Pex*100,1)}% chance a rainy day exceeds ${c} mm (${Pex>.3?'plan drainage':'low heavy-rain risk'}).`],
+  [Ps>.5?'⚠️':'✅',`<b>Waterlogging risk:</b> ${F(Ps*100,1)}% chance soil saturation exceeds 60%${Ps>.5?' (high risk — ensure drainage).':'.'}`]
+ ];
+ const mainHtml=`<div class=kp>
+  <div><b>${vol.toLocaleString()} m³</b><span>Total water (${S.ar} ha)</span></div>
+  <div><b>${F(P0*ta,1)} mm</b><span>Total storm depth</span></div>
+  <div><b>${F(Pex*100,1)}%</b><span>Rain &gt; ${c} mm risk</span></div>
+  <div><b>${F(Ps*100,1)}%</b><span>Waterlogging risk</span></div>
+ </div>
+ <div class=g2>
+  <div class=card><h3>Cumulative Irrigation Water</h3>${lc([{n:'Cumulative Q(t) mm',c:'var(--s2)',x:ts,y:cs}],'day','water (mm)')}</div>
+  <div class=card><h3>Daily Rainfall Distribution</h3>${lc([{n:'Gamma rainfall pdf',c:'var(--g)',x:xs,y:ys}],'daily rainfall (mm)','density')}</div>
+ </div>`;
+ const mathHtml=`
+  ${theory('Compute cumulative seasonal water, biomass accumulation, total storm rainfall, and rain/saturation probabilities.','Integral Calculus: definite &amp; improper integrals, Simpson’s rule, Gamma &amp; Beta functions, Wallis reduction','Q(T)=∫₀ᵀ q(t)dt ; ∫₀^∞ P₀e^(−t/τ)dt = P₀τ ; B(α,β)=Γ(α)Γ(β)/Γ(α+β)','1 mm over 1 ha = 10 m³ · Gamma(k,θ) for rain · Beta(α,β) for soil saturation.')}
+  <pre>1. Definite integral Q(${T}) = ${F(ex,3)} mm  |  Simpson (n=400) = ${F(num,3)} mm  |  |err| = ${Math.abs(num-ex).toExponential(2)}
+2. Biomass FTC check: ∫g(t)dt = ${F(ib,4)} t/ha  vs  B(${T})−B(0) = ${F(Bf(T)-B0,4)} t/ha
+3. Improper storm integral: converges to P₀τ = ${F(P0*ta,3)} mm
+4. Gamma &amp; Beta: Γ(${k}) = ${F(gam(k),5)}, mean rain = ${F(mean,3)} mm (exact ${F(k*th,3)})
+   B(${al},${be}) = ${F(Bt,6)} (numeric ∫ = ${F(Bn,6)})</pre>
+  <h4>Wallis Reduction Verification (Iₙ = ∫₀^(π/2) sinⁿx dx)</h4>
+  ${tb(['n','Reduction','Beta form','Simpson'],Array.from({length:N+1},(_,n)=>[n,F(w[n],6),F(.5*gam((n+1)/2)*gam(.5)/gam(n/2+1),6),F(sp(x=>Math.sin(x)**n,0,Math.PI/2,400),6)]))}`;
+ $('#o5').innerHTML=mainHtml+XP(it,'Use the total water volume for pump/tank planning, and the rain/saturation probabilities to prepare field drainage.')+mathBox('Show calculation background (Integral Calculus)',mathHtml,wasOpen);
 }};
+
 // ---- Dashboard
 const saveSc=()=>{const{o}=cx(),h=H();h.push({t:new Date().toLocaleString(),c:S.crop,ar:S.ar,bud:S.bud,Y:o.Y*S.ar,cost:o.cost*S.ar,wv:o.w*S.ar*10});save('h',h.slice(-30));go()},clrH=()=>{save('h',[]);go()};
-P.dash={h:()=>`<h1>Smart Analysis Dashboard &amp; Reports</h1><p class=mu>Outputs of all five analyses for <b>${S.farm}</b> (${S.loc})</p><div id=k class=kp></div><div id=er></div>
-<div class=card><h3>Crop growth and soil moisture (growth model at optimal irrigation)</h3><div id=d1></div></div>
-<div class=card><h3>Spatial moisture (moisture field)</h3><canvas id=d5 width=300 height=300></canvas></div>
-<div class=card><h3>Scenario comparison (budget changes, yield optimiser)</h3><div id=d3></div></div>
-<div class=card><h3>Farm plots (budget shared pro rata by area)</h3><div id=d4></div></div>
-<div class=card><h3>Report &amp; history</h3><button onclick="saveSc()">Save scenario</button> <button class=s onclick="clrH()">Clear history</button><div id=hi style="margin-top:10px"></div><pre id=rep></pre><p class=mu>To download a PDF, use this page’s Export → PDF (print styles are included). The text above can be copied into your report.</p></div>`,
-r:()=>{const{c,o}=cx(),s=sim(o.w,15),Y=o.Y*S.ar,wv=o.w*S.ar*10,tot=S.plots.reduce((a,p)=>a+p.a,0)||1,wa=S.wa*S.ar*10,ex=sp(t=>6*(1+.4*Math.sin(2*Math.PI*t/30)),0,S.days);
- $('#k').innerHTML=[[S.crop,'Crop'],[S.ar+' ha','Total farm area (analysed)'],[Math.round(wa).toLocaleString()+' m³','Available water'],[Math.round(S.fa*S.ar)+' kg N','Fertilizer available'],[F(Y,1)+' t','Model yield at optimum*'],[F(o.w,0)+' mm / '+F(o.f,0)+' kg','Optimal water / N per ha'],[Math.round(wv).toLocaleString()+' m³','Irrigation water used'],[F(o.w/S.wa*100,0)+'% / '+F(o.f/(S.fa||1)*100,0)+'%','Water / N utilisation'],[R(o.cost*S.ar),'Cost (budget '+R(S.bud)+')']].map(v=>`<div><b>${v[0]}</b><span>${v[1]}</span></div>`).join('');
- $('#d1').innerHTML=lc([{n:'Biomass t/ha',c:'var(--g)',x:s.t,y:s.Y.map(y=>y[2])},{n:'Moisture θ₁ %',c:'var(--s2)',x:s.t,y:s.Y.map(y=>y[0])}],'day','value')+`<p class=mu>*Yield is estimated only from the illustrative Mitscherlich-type yield model. Seasonal rain ${S.rain} mm adds to irrigation; a sample sinusoidal irrigation schedule would deliver ${F(ex,0)} mm over ${S.days} days.</p>`;
+P.dash={h:()=>`<h1>Smart Dashboard &amp; Reports</h1><p class=mu>Summary for <b>${S.farm}</b> (${S.loc})</p><div id=k class=kp></div><div id=er></div>
+<div class=g2>
+  <div class=card><h3>Growth &amp; Soil Moisture</h3><div id=d1></div></div>
+  <div class=card><h3>Field Moisture Overview</h3><canvas id=d5 width=300 height=300></canvas><p class=mu style="font-size:12.5px">Dark = dry soil · Bright = wet soil</p></div>
+</div>
+<div class=card><h3>Budget Scenarios (−40% / Base / +40%)</h3><div id=d3></div></div>
+<div class=card><h3>Multi-Crop Plot Breakdown</h3><div id=d4></div></div>
+<div class=card><h3>Saved Scenarios &amp; Export</h3><button onclick="saveSc()">Save scenario</button> <button class=s onclick="clrH()">Clear history</button><div id=hi style="margin-top:12px"></div>
+${advWrap('View copyable text report',`<pre id=rep></pre><p class=mu style="font-size:12.5px">Use browser Print → Save as PDF to export this dashboard cleanly.</p>`)}
+</div>`,
+r:()=>{const{o}=cx(),s=sim(o.w,15),Y=o.Y*S.ar,wv=o.w*S.ar*10,tot=S.plots.reduce((a,p)=>a+p.a,0)||1;
+ $('#k').innerHTML=[[S.crop+' ('+S.ar+' ha)','Crop & area'],[F(Y,1)+' t','Estimated yield'],[F(o.w,0)+' mm / '+F(o.f,0)+' kg','Optimal water / N per ha'],[Math.round(wv).toLocaleString()+' m³','Irrigation volume'],[R(o.cost*S.ar),'Spend (budget '+R(S.bud)+')']].map(v=>`<div><b>${v[0]}</b><span>${v[1]}</span></div>`).join('');
+ $('#d1').innerHTML=lc([{n:'Biomass t/ha',c:'var(--g)',x:s.t,y:s.Y.map(y=>y[2])},{n:'Moisture θ₁ %',c:'var(--s2)',x:s.t,y:s.Y.map(y=>y[0])}],'day','value');
  hm($('#d5'),Mf,0,100,0,100,S.th-6,S.th+12);
  $('#d3').innerHTML=tb(['Scenario','Budget','Water mm/ha','N kg/ha','Yield t/ha','Total yield t','Cost'],[['Low (−40%)',.6],['Base',1],['High (+40%)',1.4]].map(([n,m])=>{const q=opt(S.crop,S.bud/S.ar*m,S.wa,S.fa,S.cw,S.cf);return[n,R(S.bud*m),F(q.w,0),F(q.f,0),F(q.Y,2),F(q.Y*S.ar,1),R(q.cost*S.ar)]}));
  $('#d4').innerHTML=tb(['Plot','Crop','Area ha','Water mm','N kg/ha','Yield t/ha','Plot yield t','Plot cost'],S.plots.map(p=>{const q=opt(p.c,S.bud/tot,S.wa,S.fa,S.cw,S.cf);return[p.n,p.c,p.a,F(q.w,0),F(q.f,0),F(q.Y,2),F(q.Y*p.a,1),R(q.cost*p.a)]}));
  $('#hi').innerHTML=histTbl(8);
- $('#rep').textContent=`AGROSMART REPORT: ${S.farm}, ${S.loc}\nCrop ${S.crop} | ${S.ar} ha | ${S.soil} soil | ${S.days} days | T ${S.T} °C | rain ${S.rain} mm\nBudget ${R(S.bud)} (water ${S.cw} ₹/mm/ha, N ${S.cf} ₹/kg)\nOptimum per ha: water ${F(o.w,1)} mm, N ${F(o.f,1)} kg, yield ${F(o.Y,2)} t, cost ${R(o.cost)}\nFarm totals: yield ${F(Y,1)} t, irrigation ${Math.round(wv)} m³, cost ${R(o.cost*S.ar)}\nBiomass at day ${S.days}: ${F(s.Y[s.Y.length-1][2],2)} t/ha (K=${s.K})\nNote: educational simulation with illustrative coefficients, not measured data.`;
- {const sc=[.6,1,1.4].map(m=>opt(S.crop,S.bud/S.ar*m,S.wa,S.fa,S.cw,S.cf)),gain=(sc[2].Y/sc[1].Y-1)*100,loss=(1-sc[0].Y/sc[1].Y)*100,pl=S.plots.map(p=>{const q=opt(p.c,S.bud/tot,S.wa,S.fa,S.cw,S.cf);return{n:p.n,y:q.Y,e:q.Y*p.a/Math.max(1,q.cost*p.a)*1000}}),bp=pl.reduce((a,b)=>b.e>a.e?b:a),it=[];
- it.push([o.cost*S.ar<=S.bud*1.001?'✅':'⚠️',`<b>Budget</b>: spending ${R(o.cost*S.ar)} of ${R(S.bud)} (${F(o.cost*S.ar/Math.max(1,S.bud)*100,0)}%). Yield ${F(Y,1)} t (${F(o.Y/CR[S.crop].Y*100,0)}% of the crop maximum).`]);
- it.push([o.w/S.wa>.95?'⚠️':'✅',`<b>Resource use</b>: water ${F(o.w/S.wa*100,0)}% and nitrogen ${F(o.f/(S.fa||1)*100,0)}% of availability. ${o.w/S.wa>.95||o.f/(S.fa||1)>.95?'A resource is nearly exhausted; it is the bottleneck.':'Both have spare capacity, so money (not supply) is the limit.'}`]);
- it.push(['ℹ️',`<b>Growth model</b> (Module 2): biomass reaches ${F(s.Y[s.Y.length-1][2],1)} t/ha of ${s.K} t/ha by day ${S.days}; soil moisture settles near ${F(s.I/s.k1,1)}%.`]);
- it.push(['ℹ️',`<b>Scenarios</b>: +40% budget raises yield only ${F(gain,1)}%, while −40% cuts it by ${F(loss,1)}%. ${gain<loss/2?'Diminishing returns: the base budget is already efficient; extra money is poorly spent.':'More budget still pays off noticeably.'}`]);
- it.push(['ℹ️',`<b>Plots</b>: ${bp.n} gives the most yield per ₹1000, so it is the best place to invest first.`]);
- it.push(['ℹ️',`<b>Moisture map</b> (Module 4): the dark patch is dry soil needing irrigation; the bright patch is wet soil needing less.`]);
- $('#k').insertAdjacentHTML('afterend',XP(it,'Save this scenario, then change one input (e.g. budget or crop) and compare against the saved history.'))}
+ $('#rep').textContent=`AGROSMART REPORT: ${S.farm}, ${S.loc}\nCrop ${S.crop} | ${S.ar} ha | ${S.soil} soil | ${S.days} days | T ${S.T} °C | rain ${S.rain} mm\nBudget ${R(S.bud)} (water ${S.cw} ₹/mm/ha, N ${S.cf} ₹/kg)\nOptimum per ha: water ${F(o.w,1)} mm, N ${F(o.f,1)} kg, yield ${F(o.Y,2)} t, cost ${R(o.cost)}\nFarm totals: yield ${F(Y,1)} t, irrigation ${Math.round(wv)} m³, cost ${R(o.cost*S.ar)}\nBiomass at day ${S.days}: ${F(s.Y[s.Y.length-1][2],2)} t/ha (K=${s.K})\nNote: educational simulation with illustrative coefficients.`;
+
+ const sc=[.6,1,1.4].map(m=>opt(S.crop,S.bud/S.ar*m,S.wa,S.fa,S.cw,S.cf)),gain=(sc[2].Y/sc[1].Y-1)*100,loss=(1-sc[0].Y/sc[1].Y)*100,pl=S.plots.map(p=>{const q=opt(p.c,S.bud/tot,S.wa,S.fa,S.cw,S.cf);return{n:p.n,e:q.Y*p.a/Math.max(1,q.cost*p.a)*1000}}),bp=pl.reduce((a,b)=>b.e>a.e?b:a);
+ const it=[
+  [o.cost*S.ar<=S.bud*1.001?'✅':'⚠️',`<b>Budget efficiency:</b> spending ${R(o.cost*S.ar)} of ${R(S.bud)} for ${F(Y,1)} t (${F(o.Y/CR[S.crop].Y*100,0)}% of crop max).`],
+  ['ℹ️',`<b>Budget sensitivity:</b> +40% budget raises yield by ${F(gain,1)}%, while −40% cuts it by ${F(loss,1)}%. ${gain<loss/2?'Strong diminishing returns — your current budget is already near the sweet spot.':'Additional budget still gives solid returns.'}`],
+  ['ℹ️',`<b>Top-performing plot:</b> ${bp.n} delivers the highest yield per ₹1,000 spent.`]
+ ];
+ $('#k').insertAdjacentHTML('afterend',XP(it,'Save this scenario, then tweak budget or crop in Farm & Inputs to compare side by side.'));
 }};
-// ---- About
-P.about={h:()=>`<h1>Mathematics Methodology &amp; Project Information</h1><div class=card><h3>Overview</h3>${tb(['Application','Mathematics','Methods'],[['Agricultural Resource Allocation','Matrix Algebra','Echelon form, rank, consistency, Gauss elimination, Gauss–Seidel, eigen-decomposition (Jacobi)'],['Crop Growth &amp; Soil Moisture Prediction','Ordinary Differential Equations','Linear systems, non-homogeneous ODE, variation of parameters, diagonalisation, RK4, Jacobian stability'],['Crop Yield &amp; Resource Optimisation','Multivariate Calculus','Partial/total derivatives, chain rule, Jacobian, Hessian, Lagrange multipliers'],['Soil Moisture Distribution &amp; Irrigation Analysis','Vector Calculus','Gradient, directional derivative, div, curl, Laplacian, velocity/acceleration, T and N'],['Total Agricultural Resource Consumption','Integral Calculus','Definite and improper integrals, Simpson, reduction formula, Gamma and Beta functions']])}</div>
-<div class=card><h3>Parameter transparency</h3><p>All crop coefficients below are <b>illustrative demonstration values</b>; the reference water column follows rough, indicative FAO-style seasonal ranges. None is an experimentally fitted coefficient. Verify against FAO-56 or local agronomic trials before real use.</p>${tb(['Crop','Days','Ymax t/ha','Ref. water mm','Ref. N kg/ha','Max biomass t/ha'],Object.entries(CR).map(([n,c])=>[n,c.d,c.Y,c.W,c.N,c.K]))}</div>
-<div class=card><h3>Assumptions &amp; limitations</h3><p>Yield is a smooth, separable response function without temperature, pests or nutrient interactions. Soil moisture uses a two-layer linear bucket model, and the vector fields are defined mathematically for teaching. Budget optimisation is a 1-D search on the constraint line, checked against the Lagrange condition. Everything runs client-side in JavaScript (RK4, Simpson, Jacobi and Lanczos Γ).</p></div>
-<div class=card><h3>References</h3><p>Allen et al. (1998) FAO Irrigation &amp; Drainage Paper 56 · Strang, Linear Algebra and Its Applications · Kreyszig, Advanced Engineering Mathematics · Stewart, Calculus · Mitscherlich response-curve literature.</p></div>`};
-// ---------- router ----------
-const NAV=[['home','Home'],['farm','Farm &amp; Inputs'],['m1','Resource Allocation'],['m2','Crop Growth &amp; Moisture'],['m3','Yield Optimisation'],['m4','Moisture Distribution'],['m5','Resource Consumption'],['dash','Dashboard &amp; Reports'],['about','Methodology']];
-function go(){cur=(location.hash||'#home').slice(1);if(!P[cur])cur='home';$('#nav').innerHTML=`<div class=brand>${logo}AGROSMART</div><div class=tag>Predict. Optimize. Manage. Grow.</div>`+NAV.map(n=>`<a href="#${n[0]}" class="${n[0]==cur?'on':''}">${n[1]}</a>`).join('')+navExtra();$('#pg').innerHTML=P[cur].h();scrollTo(0,0);stagger();if(P[cur].r)P[cur].r()}
+
+// ---- Methodology
+P.about={h:()=>`<h1>Methodology &amp; Parameters</h1>
+<div class=card><h3>Modules &amp; Underlying Math</h3>${tb(['Tool','Math Domain','Methods Used'],[['Resource Allocation','Matrix Algebra','Gauss elimination, Gauss–Seidel, Jacobi eigenvalues'],['Crop Growth &amp; Moisture','Differential Equations','1st/2nd order ODEs, Variation of Parameters, RK4, Jacobian stability'],['Yield Optimisation','Multivariate Calculus','Partial derivatives, Lagrange multipliers, Hessian, elasticity'],['Moisture Distribution','Vector Calculus','Gradient, Laplacian, divergence, curl, boom kinematics'],['Resource Consumption','Integral Calculus','Definite/improper integrals, Simpson’s rule, Gamma, Beta, Wallis']])}</div>
+<div class=card><h3>Illustrative Crop Reference Values</h3><p class=mu>Demonstration values only; verify with local agronomic data or FAO-56 before real-world use.</p>${tb(['Crop','Days','Ymax t/ha','Ref. water mm','Ref. N kg/ha','Max biomass t/ha'],Object.entries(CR).map(([n,c])=>[n,c.d,c.Y,c.W,c.N,c.K]))}</div>`};
+
+// ---------- router & toggles ----------
+const NAV=[['home','Home'],['farm','Farm &amp; Inputs'],['m1','Resource Allocation'],['m2','Crop Growth'],['m3','Yield Optimisation'],['m4','Moisture Map'],['m5','Water &amp; Rain Risk'],['dash','Dashboard'],['about','Methodology']];
 const de=document.documentElement;
 de.dataset.theme=load('mode','dark')=='light'?'light':'dark';
-const navExtra=()=>`<div class=sw-wrap><button class=mb onclick="togMode()">◐ Switch light / dark</button></div>`;
-function refresh(){RS=null;if(P[cur].r&&cur!='farm')P[cur].r()}
-function togMode(){de.dataset.theme=de.dataset.theme=='light'?'dark':'light';save('mode',de.dataset.theme);refresh()}
+
+const navExtra=()=>`<div class=sw-wrap>
+  <button class="mb ${detailMode?'active':''}" onclick="togDetail()">${detailMode?'🔬 Detailed Math: ON':'✨ Simple Mode: ON'}</button>
+  <button class=mb onclick="togMode()">◐ Light / Dark</button>
+</div>`;
+
+function go(){
+  cur=(location.hash||'#home').slice(1);if(!P[cur])cur='home';
+  $('#nav').innerHTML=`<div class=brand>${logo}AGROSMART</div><div class=tag>Predict. Optimize. Manage. Grow.</div>`+NAV.map(n=>`<a href="#${n[0]}" class="${n[0]==cur?'on':''}">${n[1]}</a>`).join('')+navExtra();
+  $('#pg').innerHTML=P[cur].h();
+  scrollTo(0,0);stagger();
+  if(P[cur].r)P[cur].r();
+}
+function togMode(){de.dataset.theme=de.dataset.theme=='light'?'dark':'light';save('mode',de.dataset.theme);RS=null;if(P[cur].r&&cur!='farm')P[cur].r()}
+function togDetail(){detailMode=!detailMode;save('detail',detailMode);go()}
 const stagger=()=>[...$('#pg').children].forEach((e,i)=>e.style.setProperty('--i',Math.min(i,10)));
 const bar=document.createElement('div');bar.id='bar';document.body.appendChild(bar);
 addEventListener('scroll',()=>{bar.style.width=scrollY/Math.max(1,de.scrollHeight-innerHeight)*100+'%'},{passive:true});
 addEventListener('pointermove',e=>{de.style.setProperty('--mx',e.clientX+'px');de.style.setProperty('--my',e.clientY+'px')},{passive:true});
-addEventListener('hashchange',go);$('#pg').addEventListener('input',e=>{if(P[cur].r&&cur!='dash')P[cur].r(e)});go();
+addEventListener('hashchange',go);
+$('#pg').addEventListener('input',e=>{if(P[cur].r&&cur!='dash')P[cur].r(e)});
+go();
 </script></body></html>
